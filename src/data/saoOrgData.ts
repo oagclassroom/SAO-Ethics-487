@@ -3,6 +3,9 @@ import { ParticipantRecord } from '../types/game';
 export const WEB_APP_URL =
   'https://script.google.com/macros/s/AKfycbwT8QryKkDRbMsejL0vvHfQcdhL4Cn7obIHrT2PJgXFZlrzgUP5C9JE3Qg9xxavwa4e/exec';
 
+export const SATISFACTION_WEB_APP_URL =
+  'https://script.google.com/macros/s/AKfycbzC759mChdXnyMh0FUZvllwuThNiyZMeQq6wQXPxFDREuWw8ws90Ebq48bidddLqwxUog/exec';
+
 export const FALLBACK_DEPARTMENTS: string[] = [
   'สำนักงานการตรวจเงินแผ่นดิน (สำหรับผู้บริหาร)',
   'สำนักอำนวยการคณะกรรมการตรวจเงินแผ่นดิน',

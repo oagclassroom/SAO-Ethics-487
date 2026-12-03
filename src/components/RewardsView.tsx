@@ -242,7 +242,7 @@ export const RewardsView: React.FC<RewardsViewProps> = ({
             <div className="space-y-1">
               <h2 className="text-lg font-extrabold text-slate-900">แท่นเปิดแคปซูลรางวัล</h2>
               <p className="text-xs text-slate-500 font-body">
-                รวม 3 หมวดสนุก: เครื่องประดับแต่งตัว 10 ชิ้น · ของเล่นนินเทนโด 8 ชิ้น · เข็มกลัด 10 ชิ้น
+                รวม 3 หมวดสนุก: เครื่องประดับแต่งตัว 10 ชิ้น · ของเล่นและไอเทม 8 ชิ้น · เข็มกลัด 10 ชิ้น
               </p>
             </div>
 

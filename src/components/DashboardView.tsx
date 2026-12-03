@@ -12,6 +12,7 @@ import {
 } from '../data/saoOrgData';
 import { soundFX } from '../utils/sound';
 import { PixelSprite } from './PixelSprite';
+import { SatisfactionWidget } from './SatisfactionWidget';
 
 const LOCAL_RECORDS_KEY = 'sao_ethics_local_records_v1';
 
@@ -638,6 +639,12 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           </div>
         </div>
       )}
+
+      {/* Satisfaction Rating Widget (Private to Organizer) */}
+      <SatisfactionWidget
+        department={state.participantDept}
+        rankName={rankInfo.current.name}
+      />
 
       {/* Whistleblowing / Ethics Complaint Box */}
       <section className="toy-card p-6 bg-gradient-to-r from-red-50/70 via-white to-amber-50/50">

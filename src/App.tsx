@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Crown, Sparkles } from 'lucide-react';
+import { Crown, Sparkles, Star, X } from 'lucide-react';
 import {
   AccessoryId,
   CollectibleItem,
@@ -29,6 +29,7 @@ import { RewardsView } from './components/RewardsView';
 import { DashboardView } from './components/DashboardView';
 import { FloatingBuddy } from './components/FloatingBuddy';
 import { PixelSprite } from './components/PixelSprite';
+import { SatisfactionWidget } from './components/SatisfactionWidget';
 
 const STORAGE_KEY = 'sao_ethics_quest_nintendo_v3';
 const FONT_KEY = 'sao_ethics_font_scale';
@@ -125,6 +126,7 @@ export default function App() {
 
   const [toasts, setToasts] = useState<ToastItem[]>([]);
   const [rankUpBanner, setRankUpBanner] = useState<RankTier | null>(null);
+  const [ratingModalOpen, setRatingModalOpen] = useState(false);
   const [buddyBubble, setBuddyBubble] = useState<{ name: string; text: string } | null>(null);
   const [buddySprite, setBuddySprite] = useState<SpriteName>('boyMascot');
   const [tipIndex, setTipIndex] = useState(0);
@@ -560,13 +562,26 @@ export default function App() {
 
       {/* Footer */}
       <footer className="bg-slate-900 text-slate-200 border-t-4 border-[#FACC15] py-5 px-4 text-xs">
-        <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
-          <div className="font-bold text-white">
-            สำนักงานการตรวจเงินแผ่นดิน · สำนักบริหารทรัพยากรบุคคล (สบท.)
+        <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+          <div className="space-y-0.5">
+            <div className="font-bold text-white">
+              สำนักงานการตรวจเงินแผ่นดิน · สำนักบริหารทรัพยากรบุคคล (สบท.)
+            </div>
+            <div className="text-slate-400">
+              www.audit.go.th · www.hr-sao.audit.go.th · โทร. 02-271-8000 # 1204, 1205
+            </div>
           </div>
-          <div className="text-slate-400">
-            www.audit.go.th · www.hr-sao.audit.go.th · โทร. 02-271-8000 # 1204, 1205
-          </div>
+          <button
+            type="button"
+            onClick={() => {
+              soundFX.click();
+              setRatingModalOpen(true);
+            }}
+            className="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-amber-300 font-bold transition-colors cursor-pointer"
+          >
+            <Star className="w-3.5 h-3.5 fill-amber-300 text-amber-300" />
+            <span>ให้คะแนนความพึงพอใจสื่อนี้</span>
+          </button>
         </div>
       </footer>
 
@@ -597,7 +612,7 @@ export default function App() {
         </AnimatePresence>
       </div>
 
-      {/* Rank-Up Nintendo Celebration Modal */}
+      {/* Rank-Up Celebration Modal */}
       <AnimatePresence>
         {rankUpBanner && (
           <motion.div
@@ -648,6 +663,45 @@ export default function App() {
                   เยี่ยมเลย! ไปผจญภัยต่อ
                 </button>
               </div>
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+
+      {/* Private Satisfaction Rating Modal (User-triggered from Footer) */}
+      <AnimatePresence>
+        {ratingModalOpen && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            onClick={() => setRatingModalOpen(false)}
+            className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4"
+          >
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9, y: 16 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              exit={{ opacity: 0, scale: 0.92 }}
+              transition={{ type: 'spring', stiffness: 320, damping: 24 }}
+              onClick={(e) => e.stopPropagation()}
+              className="toy-card relative w-full max-w-md p-6 bg-white"
+            >
+              <button
+                type="button"
+                aria-label="ปิดหน้าต่างให้คะแนน"
+                onClick={() => {
+                  soundFX.click();
+                  setRatingModalOpen(false);
+                }}
+                className="absolute top-3.5 right-3.5 w-8 h-8 rounded-lg border-2 border-slate-200 hover:border-slate-900 flex items-center justify-center text-slate-500 hover:text-slate-900 transition-colors cursor-pointer"
+              >
+                <X className="w-4 h-4" />
+              </button>
+              <SatisfactionWidget
+                compact
+                department={state.participantDept}
+                rankName={getRankInfo(state.exp).current.name}
+              />
             </motion.div>
           </motion.div>
         )}
