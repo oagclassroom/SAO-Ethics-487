@@ -1,0 +1,3199 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAO ETHICS QUEST 4-8-7 | มาตรฐานทางจริยธรรม สตง.</title>
+
+  <!-- Google Fonts: Kanit (Thai UI), Sarabun (Readable Body), Press Start 2P (Pixel Accents) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700;800&family=Press+Start+2P&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FFFBF2',
+            parchment: '#F7EFE0',
+            ink: '#1E293B',
+            saoRed: '#8B1E24',
+            saoGold: '#D9A01C',
+            idealAmber: '#B45309',
+            dutyBlue: '#1D4ED8',
+            conductTeal: '#0F766E',
+            dosGreen: '#15803D',
+            dontRed: '#B91C1C',
+          },
+          fontFamily: {
+            sans: ['Kanit', 'Sarabun', 'sans-serif'],
+            body: ['Sarabun', 'Kanit', 'sans-serif'],
+            pixel: ['"Press Start 2P"', 'Kanit', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      font-size: 16px;
+    }
+
+    html.font-scale-md {
+      font-size: 18px;
+    }
+
+    html.font-scale-lg {
+      font-size: 20px;
+    }
+
+    body {
+      background-color: #FFFBF2;
+      background-image:
+        radial-gradient(#E2D5BE 1.2px, transparent 1.2px),
+        radial-gradient(#EFE5D3 1.2px, #FFFBF2 1.2px);
+      background-size: 28px 28px;
+      background-position: 0 0, 14px 14px;
+      color: #1E293B;
+      overflow-x: hidden;
+    }
+
+    /* Crisp Pixel Art SVG Rendering */
+    .pixel-art {
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+      shape-rendering: crispEdges;
+    }
+
+    /* Modern Pixel-RPG Card & Button Styling */
+    .pixel-card {
+      background: #FFFFFF;
+      border: 3px solid #1E293B;
+      border-radius: 1.25rem;
+      box-shadow: 5px 5px 0px #1E293B;
+    }
+
+    .pixel-btn {
+      border: 2.5px solid #1E293B;
+      border-radius: 0.875rem;
+      box-shadow: 3px 3px 0px #1E293B;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
+      cursor: pointer;
+    }
+
+    .pixel-btn:hover {
+      transform: translate(-1px, -1px);
+      box-shadow: 4px 4px 0px #1E293B;
+    }
+
+    .pixel-btn:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0px #1E293B;
+    }
+
+    .pixel-btn:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .nav-tab.active {
+      background-color: #8B1E24;
+      color: #FFFFFF;
+      box-shadow: 2px 2px 0px #1E293B;
+    }
+
+    /* Smooth Touch Scrolling on Mobile Modals & Nav */
+    .touch-scroll {
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior: contain;
+      touch-action: pan-y;
+    }
+
+    /* Animations */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.92) translateY(8px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    @keyframes mascotJump {
+      0%, 100% { transform: translateY(0) scale(1); }
+      35% { transform: translateY(-12px) scale(1.06); }
+      65% { transform: translateY(-4px) scale(0.98); }
+    }
+
+    @keyframes sparkleTwinkle {
+      0%, 100% { opacity: 0.35; transform: scale(0.85); }
+      50% { opacity: 1; transform: scale(1.15); }
+    }
+
+    .animate-float {
+      animation: floatSlow 3.2s ease-in-out infinite;
+    }
+
+    .animate-float-delay {
+      animation: floatSlow 3.6s ease-in-out 0.6s infinite;
+    }
+
+    .animate-pop {
+      animation: popIn 0.25s ease-out forwards;
+    }
+
+    .animate-jump {
+      animation: mascotJump 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .animate-twinkle {
+      animation: sparkleTwinkle 2s ease-in-out infinite;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 10px;
+      height: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F7EFE0;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C4A97E;
+      border-radius: 999px;
+      border: 2px solid #F7EFE0;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #8B1E24;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen flex flex-col font-sans antialiased selection:bg-amber-200 selection:text-ink">
+
+  <!-- =====================================================================
+       TOAST NOTIFICATION CONTAINER (Replaces alert())
+       ===================================================================== -->
+  <div id="toast-container" class="fixed bottom-4 right-4 z-[60] flex flex-col gap-2 max-w-xs sm:max-w-sm pointer-events-none"></div>
+
+  <!-- =====================================================================
+       FLOATING PIXEL BUDDY GIMMICK (Interactive Ethics Companion)
+       ===================================================================== -->
+  <div id="pixel-buddy-widget" class="fixed bottom-3 left-3 sm:bottom-4 sm:left-4 z-30 flex items-end gap-2">
+    <button
+      id="pixel-buddy-btn"
+      onclick="triggerBuddyTip()"
+      title="คลิกคุยกับน้องตรวจ / น้องเที่ยงธรรม เพื่อรับเกร็ดจริยธรรม 4-8-7"
+      class="pixel-btn bg-white p-1 sm:p-1.5 rounded-2xl flex items-center justify-center relative group"
+    >
+      <div id="buddy-sprite" class="w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center"></div>
+      <span class="absolute -top-2 -right-2 bg-saoGold text-ink border-2 border-ink rounded-full text-[10px] font-extrabold px-1.5 py-0.5 shadow-sm group-hover:scale-110 transition-transform">
+        💬
+      </span>
+    </button>
+    <div id="buddy-bubble" class="hidden max-w-[210px] sm:max-w-xs bg-white border-[2.5px] border-ink rounded-2xl p-3 shadow-[4px_4px_0px_#1E293B] text-xs text-ink animate-pop relative">
+      <div class="flex items-start justify-between gap-2">
+        <span id="buddy-name" class="font-extrabold text-saoRed">น้องตรวจ</span>
+        <button onclick="hideBuddyBubble()" class="text-slate-400 hover:text-ink font-bold leading-none px-1">✕</button>
+      </div>
+      <p id="buddy-text" class="mt-1 leading-relaxed text-slate-700"></p>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       TOP RPG HUD HEADER & NAVIGATION
+       ===================================================================== -->
+  <header class="sticky top-0 z-30 bg-cream/95 backdrop-blur-md border-b-[3px] border-ink shadow-sm">
+    <div class="max-w-6xl mx-auto px-3 sm:px-5 py-2.5">
+      <!-- Row 1: Brand + RPG Status + Sound/Font Controls -->
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <!-- Brand -->
+        <button onclick="switchView('home')" class="flex items-center gap-2 text-left group focus:outline-none">
+          <div id="hud-logo-sprite" class="w-9 h-9 sm:w-10 sm:h-10 bg-saoRed border-2 border-ink rounded-xl flex items-center justify-center shadow-[2px_2px_0px_#1E293B] group-hover:scale-105 transition-transform shrink-0"></div>
+          <div>
+            <div class="font-pixel text-[9px] sm:text-xs text-saoRed tracking-tight leading-tight">
+              SAO ETHICS QUEST
+            </div>
+            <div class="text-[11px] sm:text-xs font-bold text-slate-600 leading-tight">
+              มาตรฐานทางจริยธรรม 4-8-7 • สบท. สตง.
+            </div>
+          </div>
+        </button>
+
+        <!-- Right HUD Controls -->
+        <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+          <!-- Level & EXP Pill -->
+          <div class="flex items-center gap-2 bg-white border-2 border-ink rounded-xl px-2.5 py-1 shadow-[2px_2px_0px_#1E293B]">
+            <span id="hud-lvl" class="font-pixel text-[9px] sm:text-[10px] bg-saoGold text-ink px-1.5 py-0.5 rounded border border-ink">LVL 1</span>
+            <span id="hud-exp-mobile" class="sm:hidden text-[11px] font-extrabold text-saoRed">0 EXP</span>
+            <div class="hidden sm:flex flex-col w-24">
+              <div class="flex justify-between text-[10px] font-bold leading-none mb-1">
+                <span id="hud-exp-text" class="text-saoRed">0 EXP</span>
+                <span id="hud-progress-text" class="text-slate-500">0/19</span>
+              </div>
+              <div class="w-full h-1.5 bg-slate-200 rounded-full overflow-hidden border border-ink/40">
+                <div id="hud-exp-bar" class="h-full bg-saoGold transition-all duration-300" style="width: 0%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Font Size Controls (3 Levels) -->
+          <div class="flex items-center bg-white border-2 border-ink rounded-xl p-0.5 shadow-[2px_2px_0px_#1E293B]" title="ปรับขนาดตัวอักษร">
+            <button id="font-btn-sm" onclick="setFontScale('sm')" class="px-1.5 sm:px-2 py-0.5 rounded-lg text-[11px] font-bold bg-saoRed text-white transition-colors cursor-pointer">ก-</button>
+            <button id="font-btn-md" onclick="setFontScale('md')" class="px-1.5 sm:px-2 py-0.5 rounded-lg text-xs font-bold text-ink hover:bg-cream transition-colors cursor-pointer">ก</button>
+            <button id="font-btn-lg" onclick="setFontScale('lg')" class="px-1.5 sm:px-2 py-0.5 rounded-lg text-sm font-bold text-ink hover:bg-cream transition-colors cursor-pointer">ก+</button>
+          </div>
+
+          <!-- BGM Button + Pop-up Volume Controller -->
+          <div id="bgm-control-wrapper" class="relative">
+            <button
+              id="bgm-toggle-btn"
+              onclick="toggleBGMPopover(event)"
+              title="ตั้งค่าเสียงเพลงพื้นหลัง"
+              class="pixel-btn bg-white px-2.5 py-1 text-xs font-bold flex items-center gap-1"
+            >
+              <span id="bgm-icon">🔇</span>
+              <span class="hidden sm:inline">เพลง</span>
+            </button>
+
+            <!-- Hidden Pop-up Panel -->
+            <div
+              id="bgm-popover"
+              class="hidden absolute right-0 mt-2 w-60 bg-white border-[2.5px] border-ink rounded-2xl p-3.5 shadow-[4px_4px_0px_#1E293B] z-50 animate-pop space-y-3"
+            >
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-extrabold text-ink flex items-center gap-1.5">
+                  <span>🎵</span><span>เสียงเพลงพื้นหลัง</span>
+                </span>
+                <button onclick="closeBGMPopover()" class="text-slate-400 hover:text-ink font-bold text-xs px-1 cursor-pointer">✕</button>
+              </div>
+
+              <button
+                id="bgm-power-btn"
+                onclick="toggleBGM()"
+                class="w-full pixel-btn bg-cream text-ink py-2 px-3 text-xs font-extrabold flex items-center justify-center gap-1.5"
+              >
+                <span>▶</span><span>เปิดเพลงพื้นหลัง</span>
+              </button>
+
+              <div class="space-y-1">
+                <div class="flex items-center justify-between text-[11px] font-bold text-slate-600">
+                  <span>ระดับความดัง</span>
+                  <span id="bgm-vol-label" class="text-saoRed font-extrabold">70%</span>
+                </div>
+                <input
+                  id="bgm-volume-slider"
+                  type="range"
+                  min="0"
+                  max="100"
+                  value="70"
+                  oninput="setBGMVolume(this.value)"
+                  title="ปรับระดับเสียงเพลงพื้นหลัง"
+                  aria-label="ปรับระดับเสียงเพลงพื้นหลัง"
+                  class="w-full h-2 accent-saoRed cursor-pointer"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- SFX Toggle -->
+          <button
+            id="sfx-toggle-btn"
+            onclick="toggleSFX()"
+            title="เปิด/ปิดเสียงเอฟเฟกต์"
+            class="pixel-btn bg-emerald-50 px-2.5 py-1 text-xs font-bold flex items-center gap-1"
+          >
+            <span id="sfx-icon">🔊</span>
+            <span class="hidden sm:inline">เอฟเฟกต์</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Row 2: Main Navigation Tabs -->
+      <nav class="mt-2.5 flex items-center gap-1.5 sm:gap-2 overflow-x-auto pb-1">
+        <button onclick="switchView('home')" id="nav-home" class="nav-tab active pixel-btn bg-white px-3 py-1.5 text-xs sm:text-sm font-bold whitespace-nowrap flex items-center gap-1.5">
+          <span>🏰</span><span>หน้าแรก</span>
+        </button>
+        <button onclick="switchView('deck')" id="nav-deck" class="nav-tab pixel-btn bg-white px-3 py-1.5 text-xs sm:text-sm font-bold whitespace-nowrap flex items-center gap-1.5">
+          <span>📚</span><span>คลัง 4-8-7</span>
+          <span id="nav-deck-badge" class="text-[10px] px-1.5 py-0.5 rounded-full bg-amber-100 text-ink border border-ink">0/19</span>
+        </button>
+        <button onclick="switchView('arcade')" id="nav-arcade" class="nav-tab pixel-btn bg-white px-3 py-1.5 text-xs sm:text-sm font-bold whitespace-nowrap flex items-center gap-1.5">
+          <span>🎮</span><span>เกม ใช่ หรือ ไม่?</span>
+        </button>
+        <button onclick="switchView('missions')" id="nav-missions" class="nav-tab pixel-btn bg-white px-3 py-1.5 text-xs sm:text-sm font-bold whitespace-nowrap flex items-center gap-1.5">
+          <span>🕵️</span><span>ภารกิจ 5 เคส</span>
+          <span id="nav-mission-badge" class="text-[10px] px-1.5 py-0.5 rounded-full bg-sky-100 text-ink border border-ink">0/5</span>
+        </button>
+        <button onclick="switchView('dashboard')" id="nav-dashboard" class="nav-tab pixel-btn bg-white px-3 py-1.5 text-xs sm:text-sm font-bold whitespace-nowrap flex items-center gap-1.5">
+          <span>📊</span><span>บันทึกผล & แดชบอร์ด</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       MAIN CONTENT AREA (5 SPA VIEWS)
+       ===================================================================== -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-3 sm:px-5 py-6 pb-24">
+
+    <!-- ===================================================================
+         VIEW 1: HOME (HERO + 4-8-7 PILLARS + PROGRESS DASHBOARD)
+         =================================================================== -->
+    <section id="view-home" class="space-y-6 animate-pop">
+      <!-- Hero Banner Card -->
+      <div class="pixel-card p-5 sm:p-8 bg-gradient-to-br from-white via-cream to-amber-50/70 relative overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <!-- Left Text -->
+          <div class="lg:col-span-7 space-y-4">
+            <div class="inline-flex items-center gap-2 bg-saoRed text-white text-xs font-bold px-3 py-1 rounded-full border-2 border-ink shadow-[2px_2px_0px_#1E293B]">
+              <span>✨</span>
+              <span>สื่อการเรียนรู้แบบโต้ตอบ • สำนักบริหารทรัพยากรบุคคล (สบท.)</span>
+            </div>
+
+            <h1 class="text-2xl sm:text-4xl font-extrabold text-ink leading-tight">
+              ผจญภัยในโลกมาตรฐานทางจริยธรรม
+              <span class="block text-saoRed mt-1">รหัสลับ “4 - 8 - 7” ของ สตง.</span>
+            </h1>
+
+            <p class="text-sm sm:text-base text-slate-700 font-body leading-relaxed">
+              เรียนรู้ข้อกำหนดจริยธรรมเจ้าหน้าที่และบุคลากรอื่นของสำนักงานการตรวจเงินแผ่นดินครบทั้ง <strong>19 ข้อ</strong>
+              ผ่านการ์ดเปรียบเทียบ <strong>ข้อควรทำ (Dos)</strong> และ <strong>ข้อไม่ควรทำ (Don'ts)</strong>
+              พร้อมเกมทดสอบไหวพริบ ภารกิจจำลองสถานการณ์จริง และ<strong>บันทึกผลการเรียนรู้เพื่อดูแดชบอร์ดผู้เข้าร่วมกิจกรรม</strong>ได้ทันที!
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-wrap gap-3 pt-1">
+              <button onclick="switchView('deck')" class="pixel-btn bg-saoRed text-white px-5 py-3 text-sm sm:text-base font-bold flex items-center gap-2">
+                <span>🚀</span><span>เริ่มเรียนรู้ 19 ข้อ</span>
+              </button>
+              <button onclick="switchView('arcade')" class="pixel-btn bg-saoGold text-ink px-5 py-3 text-sm sm:text-base font-bold flex items-center gap-2">
+                <span>🎮</span><span>ลุยเกม ใช่ หรือ ไม่?</span>
+              </button>
+              <button onclick="switchView('missions')" class="pixel-btn bg-white text-ink px-4 py-3 text-sm sm:text-base font-bold flex items-center gap-2">
+                <span>🕵️</span><span>ภารกิจ 5 เคสจริง</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Pixel Stage -->
+          <div class="lg:col-span-5 flex flex-col items-center justify-center">
+            <div class="w-full max-w-sm bg-white border-[3px] border-ink rounded-2xl p-5 shadow-[5px_5px_0px_#1E293B] relative">
+              <span class="absolute top-3 left-4 text-saoGold text-sm animate-twinkle select-none">✦</span>
+              <span class="absolute top-3 right-4 text-saoGold text-sm animate-twinkle select-none" style="animation-delay: 0.7s">✦</span>
+              <div class="flex items-end justify-center gap-2 sm:gap-4 py-2">
+                <button onclick="pokeMascot('boy')" title="คลิกทักทายน้องตรวจ" class="focus:outline-none cursor-pointer group">
+                  <div id="hero-boy-sprite" class="animate-float group-hover:scale-105 transition-transform"></div>
+                  <div class="text-[10px] font-bold text-slate-500 mt-1">น้องตรวจ</div>
+                </button>
+                <div id="hero-scale-sprite" class="mb-7"></div>
+                <button onclick="pokeMascot('girl')" title="คลิกทักทายน้องเที่ยงธรรม" class="focus:outline-none cursor-pointer group">
+                  <div id="hero-girl-sprite" class="animate-float-delay group-hover:scale-105 transition-transform"></div>
+                  <div class="text-[10px] font-bold text-slate-500 mt-1">น้องเที่ยงธรรม</div>
+                </button>
+              </div>
+              <div class="mt-2 bg-cream border-2 border-ink rounded-xl p-3 text-center">
+                <p id="hero-mascot-speech" class="text-xs sm:text-sm font-semibold text-ink">
+                  “สวัสดีครับ! ลองคลิกที่ตัวพวกเรา หรือเริ่มสะสม EXP เพื่อปลดล็อกยศ <span class="text-saoRed font-bold">ปรมาจารย์จริยธรรม สตง.</span> กันเลย!”
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Pillars: 4 - 8 - 7 Interactive Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <!-- 4 อุดมการณ์ -->
+        <button onclick="jumpToDeck('ideal')" class="pixel-card p-5 text-left hover:-translate-y-1 transition-transform bg-gradient-to-b from-amber-50 to-white group">
+          <div class="flex items-center justify-between">
+            <span class="font-pixel text-2xl text-idealAmber">4</span>
+            <div id="pillar-flag-sprite" class="group-hover:scale-110 transition-transform"></div>
+          </div>
+          <h2 class="text-lg font-extrabold text-ink mt-2">จริยธรรมอันเป็นอุดมการณ์</h2>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1 font-body">
+            สถาบันหลัก ประโยชน์ชาติเหนือตน ซื่อสัตย์สุจริต และไม่เรียกรับสินบน
+          </p>
+          <div class="mt-3 inline-flex items-center gap-1 text-xs font-bold text-idealAmber">
+            <span>เปิดดู 4 ข้อ</span><span>→</span>
+          </div>
+        </button>
+
+        <!-- 8 การปฏิบัติหน้าที่ -->
+        <button onclick="jumpToDeck('duty')" class="pixel-card p-5 text-left hover:-translate-y-1 transition-transform bg-gradient-to-b from-blue-50 to-white group">
+          <div class="flex items-center justify-between">
+            <span class="font-pixel text-2xl text-dutyBlue">8</span>
+            <div id="pillar-mag-sprite" class="group-hover:scale-110 transition-transform"></div>
+          </div>
+          <h2 class="text-lg font-extrabold text-ink mt-2">จริยธรรมในการปฏิบัติหน้าที่</h2>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1 font-body">
+            มาตรฐานตรวจเงินแผ่นดิน จรรยาบรรณ No Gift Policy รักษาความลับ และความเป็นกลาง
+          </p>
+          <div class="mt-3 inline-flex items-center gap-1 text-xs font-bold text-dutyBlue">
+            <span>เปิดดู 8 ข้อ</span><span>→</span>
+          </div>
+        </button>
+
+        <!-- 7 วิถีดำรงตน -->
+        <button onclick="jumpToDeck('conduct')" class="pixel-card p-5 text-left hover:-translate-y-1 transition-transform bg-gradient-to-b from-teal-50 to-white group">
+          <div class="flex items-center justify-between">
+            <span class="font-pixel text-2xl text-conductTeal">7</span>
+            <div id="pillar-shield-sprite" class="group-hover:scale-110 transition-transform"></div>
+          </div>
+          <h2 class="text-lg font-extrabold text-ink mt-2">จริยธรรมในการดำรงตน</h2>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1 font-body">
+            อุทิศเวลา ทรัพย์สินรัฐคุ้มค่า ให้เกียรติผู้อื่น ไม่แอบอ้างผลงาน และไม่คุกคามทางเพศ
+          </p>
+          <div class="mt-3 inline-flex items-center gap-1 text-xs font-bold text-conductTeal">
+            <span>เปิดดู 7 ข้อ</span><span>→</span>
+          </div>
+        </button>
+      </div>
+
+      <!-- Player Progress Summary Dashboard -->
+      <div class="pixel-card p-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <h3 class="text-base sm:text-lg font-extrabold text-ink flex items-center gap-2">
+            <span>📊</span><span>สถานะการผจญภัยของคุณ</span>
+          </h3>
+          <span id="home-rank-pill" class="px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-saoRed border-2 border-ink">
+            ยศปัจจุบัน: ผู้เริ่มต้นเส้นทางจริยธรรม
+          </span>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="bg-cream border-2 border-ink rounded-xl p-3 text-center">
+            <div class="text-xs font-bold text-slate-500">คลังจริยธรรม</div>
+            <div id="stat-learned" class="text-xl sm:text-2xl font-extrabold text-saoRed mt-0.5">0 / 19</div>
+            <div class="text-[11px] text-slate-500">ข้อที่เปิดอ่านแล้ว</div>
+          </div>
+          <div class="bg-cream border-2 border-ink rounded-xl p-3 text-center">
+            <div class="text-xs font-bold text-slate-500">เกม ใช่ หรือ ไม่?</div>
+            <div id="stat-arcade" class="text-xl sm:text-2xl font-extrabold text-dutyBlue mt-0.5">0 / 10</div>
+            <div class="text-[11px] text-slate-500">คะแนนสูงสุด</div>
+          </div>
+          <div class="bg-cream border-2 border-ink rounded-xl p-3 text-center">
+            <div class="text-xs font-bold text-slate-500">ภารกิจ 5 เคสจริง</div>
+            <div id="stat-missions" class="text-xl sm:text-2xl font-extrabold text-conductTeal mt-0.5">0 / 5</div>
+            <div class="text-[11px] text-slate-500">เคสที่ผ่านแล้ว</div>
+          </div>
+          <div class="bg-cream border-2 border-ink rounded-xl p-3 text-center">
+            <div class="text-xs font-bold text-slate-500">ค่าประสบการณ์รวม</div>
+            <div id="stat-exp" class="text-xl sm:text-2xl font-extrabold text-idealAmber mt-0.5">0 EXP</div>
+            <div id="stat-lvl" class="text-[11px] text-slate-500">Level 1</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         VIEW 2: ETHICS DECK (19 INTERACTIVE DOS & DON'TS CARDS)
+         =================================================================== -->
+    <section id="view-deck" class="hidden space-y-5 animate-pop">
+      <div class="pixel-card p-4 sm:p-6 space-y-4">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+          <div>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-ink flex items-center gap-2">
+              <span>📚</span><span>คลังมาตรฐานทางจริยธรรม 4-8-7</span>
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+              คลิกที่การ์ดแต่ละข้อเพื่อดูรายละเอียด <strong>ข้อควรทำ (Dos)</strong> และ <strong>ข้อไม่ควรทำ (Don'ts)</strong> พร้อมสะสม +10 EXP ต่อข้อ
+            </p>
+          </div>
+          <div class="relative w-full md:w-72">
+            <input
+              id="deck-search"
+              type="text"
+              oninput="renderDeck()"
+              placeholder="🔍 ค้นหาคำสำคัญ เช่น ของขวัญ, ความลับ..."
+              class="w-full bg-cream border-2 border-ink rounded-xl px-3.5 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-saoGold"
+            />
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="flex flex-wrap gap-2">
+          <button onclick="setDeckFilter('all')" id="filter-all" class="filter-pill pixel-btn px-3.5 py-1.5 text-xs sm:text-sm font-bold bg-saoRed text-white">
+            ทั้งหมด (19)
+          </button>
+          <button onclick="setDeckFilter('ideal')" id="filter-ideal" class="filter-pill pixel-btn px-3.5 py-1.5 text-xs sm:text-sm font-bold bg-white text-idealAmber">
+            🟡 4 อุดมการณ์
+          </button>
+          <button onclick="setDeckFilter('duty')" id="filter-duty" class="filter-pill pixel-btn px-3.5 py-1.5 text-xs sm:text-sm font-bold bg-white text-dutyBlue">
+            🔵 8 การปฏิบัติหน้าที่
+          </button>
+          <button onclick="setDeckFilter('conduct')" id="filter-conduct" class="filter-pill pixel-btn px-3.5 py-1.5 text-xs sm:text-sm font-bold bg-white text-conductTeal">
+            🟢 7 วิถีดำรงตน
+          </button>
+        </div>
+
+        <!-- Pixel Guide Banner inside Deck -->
+        <div class="bg-cream border-2 border-ink rounded-2xl p-3 flex items-center gap-3">
+          <div id="deck-guide-sprite" class="w-14 h-14 bg-white border-2 border-ink rounded-xl flex items-center justify-center shrink-0"></div>
+          <div class="text-xs sm:text-sm">
+            <div class="font-extrabold text-saoRed">น้องเที่ยงธรรม แนะนำ:</div>
+            <p id="deck-guide-text" class="text-slate-700 mt-0.5">
+              กดเปิดอ่านให้ครบทั้ง 19 ข้อเพื่อรับโบนัส +10 EXP ต่อข้อ และเตรียมพร้อมลุยเกม ใช่ หรือ ไม่? ได้เลยค่ะ!
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cards Grid -->
+      <div id="deck-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- ===================================================================
+         VIEW 3: ARCADE GAME (DOS VS DON'TS SWIPE / QUIZ)
+         =================================================================== -->
+    <section id="view-arcade" class="hidden space-y-5 animate-pop">
+      <div class="pixel-card p-5 sm:p-7 max-w-3xl mx-auto">
+        <!-- Header Bar -->
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b-2 border-dashed border-slate-300">
+          <div>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-ink flex items-center gap-2">
+              <span>🎮</span><span>เกม ใช่ หรือ ไม่? (Dos vs. Don'ts)</span>
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-600">สุ่มสถานการณ์รอบละ 10 ข้อ • ตอบถูกรับ +15 EXP ต่อข้อ</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <span id="arcade-q-counter" class="px-3 py-1 bg-cream border-2 border-ink rounded-xl text-xs font-extrabold">ข้อ 1 / 10</span>
+            <span id="arcade-streak-badge" class="px-3 py-1 bg-amber-100 border-2 border-ink rounded-xl text-xs font-extrabold text-idealAmber">🔥 0</span>
+          </div>
+        </div>
+
+        <!-- Start Screen -->
+        <div id="arcade-start" class="py-8 text-center space-y-5">
+          <div class="flex justify-center">
+            <div class="bg-cream border-2 border-ink rounded-2xl p-4 shadow-[4px_4px_0px_#1E293B]">
+              <div id="arcade-start-sprite" class="flex justify-center"></div>
+            </div>
+          </div>
+          <div class="space-y-2 max-w-md mx-auto">
+            <h3 class="text-lg sm:text-xl font-extrabold text-ink">พร้อมทดสอบไหวพริบด้านจริยธรรมหรือยัง?</h3>
+            <p class="text-sm text-slate-600 font-body">
+              ระบบจะสุ่มพฤติกรรม 10 ข้อจากมาตรฐานทางจริยธรรม สตง. ให้คุณตัดสินใจว่าพฤติกรรมนั้น
+              <strong class="text-dosGreen">“ควรทำ (Dos)”</strong> หรือ <strong class="text-dontRed">“ไม่ควรทำ (Don'ts)”</strong>
+            </p>
+          </div>
+          <button onclick="startArcadeGame()" class="pixel-btn bg-saoRed text-white px-7 py-3 text-base font-bold">
+            ▶ เริ่มเกมเลย!
+          </button>
+        </div>
+
+        <!-- Active Play Screen -->
+        <div id="arcade-play" class="hidden pt-5 space-y-5">
+          <!-- Mascot Dialogue -->
+          <div class="bg-cream border-2 border-ink rounded-2xl p-3.5 flex items-center gap-3">
+            <div id="arcade-mascot-sprite" class="w-14 h-14 bg-white border-2 border-ink rounded-xl flex items-center justify-center shrink-0"></div>
+            <div>
+              <div class="text-xs font-extrabold text-saoRed">น้องตรวจ ถามว่า:</div>
+              <p id="arcade-mascot-dialogue" class="text-xs sm:text-sm text-slate-700 mt-0.5">
+                ลองพิจารณาดูนะครับ พฤติกรรมนี้ “ควรทำ” หรือ “ไม่ควรทำ”?
+              </p>
+            </div>
+          </div>
+
+          <!-- Question Box -->
+          <div class="bg-white border-[3px] border-ink rounded-2xl p-6 text-center shadow-[4px_4px_0px_#1E293B]">
+            <span id="arcade-cat-tag" class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-ink border border-ink mb-3">
+              หมวดจริยธรรม
+            </span>
+            <p id="arcade-question-text" class="text-lg sm:text-xl font-extrabold text-ink leading-snug">
+              ...
+            </p>
+          </div>
+
+          <!-- Answer Buttons -->
+          <div id="arcade-buttons" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <button onclick="answerArcade(true)" class="pixel-btn bg-dosGreen text-white py-4 px-5 text-base sm:text-lg font-extrabold flex items-center justify-center gap-2">
+              <span class="text-xl">✔</span><span>ควรทำ (Dos)</span>
+            </button>
+            <button onclick="answerArcade(false)" class="pixel-btn bg-dontRed text-white py-4 px-5 text-base sm:text-lg font-extrabold flex items-center justify-center gap-2">
+              <span class="text-xl">✖</span><span>ไม่ควรทำ (Don'ts)</span>
+            </button>
+          </div>
+
+          <!-- Feedback Panel -->
+          <div id="arcade-feedback" class="hidden border-2 border-ink rounded-2xl p-4 space-y-2 animate-pop">
+            <div class="flex items-center justify-between gap-2">
+              <div id="arcade-fb-title" class="font-extrabold text-base"></div>
+              <span id="arcade-fb-exp" class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-white border border-ink"></span>
+            </div>
+            <p id="arcade-fb-ref" class="text-xs sm:text-sm text-slate-700 font-body"></p>
+            <div class="pt-2 text-right">
+              <button onclick="nextArcadeQuestion()" class="pixel-btn bg-ink text-white px-5 py-2 text-sm font-bold">
+                ข้อถัดไป →
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="arcade-result" class="hidden py-6 text-center space-y-4 animate-pop">
+          <div id="arcade-trophy-sprite" class="flex justify-center"></div>
+          <h3 class="text-2xl font-extrabold text-ink">จบเกมแล้ว! ยอดเยี่ยมมาก 🎉</h3>
+          <div class="text-4xl font-extrabold text-saoRed" id="arcade-final-score">0 / 10</div>
+          <p id="arcade-final-msg" class="text-sm text-slate-600 max-w-md mx-auto"></p>
+          <div class="flex flex-wrap justify-center gap-3 pt-2">
+            <button onclick="startArcadeGame()" class="pixel-btn bg-saoGold text-ink px-5 py-2.5 text-sm font-bold">
+              🔄 เล่นอีกรอบ (สุ่มโจทย์ใหม่)
+            </button>
+            <button onclick="switchView('missions')" class="pixel-btn bg-saoRed text-white px-5 py-2.5 text-sm font-bold">
+              🕵️ ไปลุยภารกิจ 5 เคสจริง →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         VIEW 4: SCENARIO MISSIONS (5 REALISTIC SAO WORKPLACE CASES)
+         =================================================================== -->
+    <section id="view-missions" class="hidden space-y-5 animate-pop">
+      <div class="pixel-card p-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-ink flex items-center gap-2">
+              <span>🕵️</span><span>ภารกิจจำลอง 5 เคสจริงใน สตง.</span>
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-600">
+              ฝึกตัดสินใจในสถานการณ์จริงที่อาจพบระหว่างปฏิบัติหน้าที่ • ผ่านแต่ละเคสรับ +30 EXP
+            </p>
+          </div>
+          <span id="mission-progress-pill" class="self-start sm:self-center px-3 py-1 rounded-full text-xs font-extrabold bg-sky-100 text-dutyBlue border-2 border-ink">
+            ผ่านแล้ว 0 / 5 ภารกิจ
+          </span>
+        </div>
+
+        <!-- Mission Selector Tabs -->
+        <div id="mission-tabs" class="mt-4 flex flex-wrap gap-2"></div>
+      </div>
+
+      <!-- Active Mission Stage -->
+      <div id="mission-stage" class="pixel-card p-5 sm:p-7"></div>
+    </section>
+
+    <!-- ===================================================================
+         VIEW 5: RECORD SUBMISSION & PARTICIPANT DASHBOARD
+         =================================================================== -->
+    <section id="view-dashboard" class="hidden space-y-6 animate-pop">
+      <!-- Sub-tab Switcher -->
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2">
+          <button
+            id="subtab-form-btn"
+            onclick="switchDashboardTab('form')"
+            class="pixel-btn bg-saoRed text-white px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-1.5"
+          >
+            <span>📝</span><span>บันทึกข้อมูลผู้เข้าร่วม</span>
+          </button>
+          <button
+            id="subtab-board-btn"
+            onclick="switchDashboardTab('board')"
+            class="pixel-btn bg-white text-ink px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-1.5"
+          >
+            <span>📊</span><span>แดชบอร์ดผู้เข้าร่วมกิจกรรม</span>
+          </button>
+        </div>
+        <button
+          id="dashboard-refresh-btn"
+          onclick="refreshDashboardData()"
+          class="hidden pixel-btn bg-amber-100 text-ink px-3.5 py-2 text-xs sm:text-sm font-bold flex items-center gap-1.5"
+        >
+          <span>🔄</span><span>อัปเดตข้อมูลล่าสุด</span>
+        </button>
+      </div>
+
+      <!-- SECTION A: RECORD SUBMISSION FORM -->
+      <div id="dash-section-form" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <!-- Left: Completion Checklist + Mascot -->
+        <div class="lg:col-span-5 pixel-card p-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <div id="form-mascot-sprite" class="w-16 h-16 bg-cream border-2 border-ink rounded-2xl flex items-center justify-center shrink-0"></div>
+            <div>
+              <h2 class="text-lg sm:text-xl font-extrabold text-ink">เช็กลิสต์ก่อนบันทึกผล</h2>
+              <p class="text-xs text-slate-600">ทำกิจกรรมให้ครบทั้ง 3 ส่วน เพื่อปลดล็อกปุ่มบันทึกข้อมูลเข้าร่วมกิจกรรมครับ</p>
+            </div>
+          </div>
+
+          <div id="submit-checklist-box" class="bg-cream border-2 border-ink rounded-2xl p-4 space-y-2.5 text-xs"></div>
+
+          <div class="bg-amber-50 border-2 border-ink rounded-2xl p-3.5 text-xs text-slate-700 space-y-1">
+            <div class="font-extrabold text-saoRed">สถานะคะแนนของคุณที่จะถูกบันทึก:</div>
+            <div class="flex flex-wrap gap-2 pt-1 font-bold">
+              <span id="form-score-arcade" class="px-2.5 py-1 bg-white border border-ink rounded-lg">🎮 คะแนนเกม: 0/10</span>
+              <span id="form-score-exp" class="px-2.5 py-1 bg-white border border-ink rounded-lg">⭐ EXP: 0</span>
+              <span id="form-score-lvl" class="px-2.5 py-1 bg-white border border-ink rounded-lg">🏅 Level 1</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Participant Information Form -->
+        <div class="lg:col-span-7 pixel-card p-5 sm:p-6 space-y-4">
+          <div>
+            <h2 class="text-xl font-extrabold text-ink flex items-center gap-2">
+              <span>📝</span><span>บันทึกข้อมูลผู้เข้าร่วมกิจกรรม</span>
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+              กรอกข้อมูลให้ครบถ้วนและกดบันทึก เพื่อแสดงสถิติของคุณบนแดชบอร์ดผู้เข้าร่วมกิจกรรมทันที
+            </p>
+          </div>
+
+          <div class="space-y-3.5">
+            <!-- 1. Full Name -->
+            <div>
+              <label for="input-fullname" class="block text-xs font-bold text-ink mb-1">ชื่อ - นามสกุล *</label>
+              <input
+                id="input-fullname"
+                type="text"
+                oninput="saveFormDraft()"
+                placeholder="เช่น นายสมชาย รักเที่ยงธรรม"
+                class="w-full bg-cream border-2 border-ink rounded-xl px-3.5 py-2.5 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-saoGold"
+              />
+            </div>
+
+            <!-- 2. Department (Dropdown Only) -->
+            <div>
+              <div class="flex items-center justify-between mb-1">
+                <label for="input-department" class="block text-xs font-bold text-ink">สังกัด *</label>
+                <span id="dept-count-hint" class="text-[11px] font-semibold text-slate-500">ทั้งหมด 142 สังกัด</span>
+              </div>
+              <select
+                id="input-department"
+                onchange="saveFormDraft()"
+                class="w-full bg-cream border-2 border-ink rounded-xl px-3.5 py-2.5 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-saoGold"
+              >
+                <option value="">-- เลือกสังกัด --</option>
+              </select>
+            </div>
+
+            <!-- 3. Position & 4. Level -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div>
+                <label for="input-position" class="block text-xs font-bold text-ink mb-1">ตำแหน่ง *</label>
+                <select
+                  id="input-position"
+                  onchange="saveFormDraft()"
+                  class="w-full bg-cream border-2 border-ink rounded-xl px-3.5 py-2.5 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-saoGold"
+                >
+                  <option value="">-- เลือกตำแหน่ง --</option>
+                </select>
+              </div>
+              <div>
+                <label for="input-level" class="block text-xs font-bold text-ink mb-1">ระดับ *</label>
+                <select
+                  id="input-level"
+                  onchange="saveFormDraft()"
+                  class="w-full bg-cream border-2 border-ink rounded-xl px-3.5 py-2.5 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-saoGold"
+                >
+                  <option value="">-- เลือกระดับ --</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-2">
+            <button
+              id="submit-record-btn"
+              onclick="submitParticipantRecord()"
+              class="w-full pixel-btn bg-saoRed text-white py-3.5 px-4 text-sm sm:text-base font-extrabold flex items-center justify-center gap-2"
+            >
+              <span>💾</span><span>บันทึกข้อมูล & แสดงแดชบอร์ด</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION B: LIVE PARTICIPANT DASHBOARD -->
+      <div id="dash-section-board" class="hidden space-y-5">
+        <!-- Celebration Banner (Shown right after submission) -->
+        <div id="dash-celebration-banner" class="hidden pixel-card p-4 sm:p-5 bg-gradient-to-r from-emerald-50 via-amber-50 to-white animate-pop">
+          <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+            <div class="flex items-center gap-2 shrink-0">
+              <div id="dash-boy-sprite"></div>
+              <div id="dash-girl-sprite"></div>
+            </div>
+            <div class="space-y-1">
+              <div class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-extrabold bg-dosGreen text-white border border-ink">
+                🎉 บันทึกข้อมูลสำเร็จแล้ว!
+              </div>
+              <h3 id="dash-celebration-title" class="text-base sm:text-lg font-extrabold text-ink">
+                ขอบคุณที่ร่วมเรียนรู้มาตรฐานทางจริยธรรม 4-8-7 ของ สตง.
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600">
+                ข้อมูลและคะแนนของคุณถูกอัปเดตลงบนแดชบอร์ดผู้เข้าร่วมกิจกรรมเรียบร้อยแล้วครับ
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 KPI Cards -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+          <div class="pixel-card p-4 bg-gradient-to-b from-amber-50 to-white">
+            <div class="text-xs font-bold text-slate-500">👥 ผู้เข้าร่วมทั้งหมด</div>
+            <div id="kpi-total-users" class="text-2xl sm:text-3xl font-extrabold text-saoRed mt-1">0</div>
+            <div class="text-[11px] text-slate-500">คน</div>
+          </div>
+          <div class="pixel-card p-4 bg-gradient-to-b from-blue-50 to-white">
+            <div class="text-xs font-bold text-slate-500">🎮 คะแนนเกมเฉลี่ย</div>
+            <div id="kpi-avg-score" class="text-2xl sm:text-3xl font-extrabold text-dutyBlue mt-1">0.0</div>
+            <div class="text-[11px] text-slate-500">เต็ม 10 คะแนน</div>
+          </div>
+          <div class="pixel-card p-4 bg-gradient-to-b from-teal-50 to-white">
+            <div class="text-xs font-bold text-slate-500">🏛️ สังกัดที่เข้าร่วม</div>
+            <div id="kpi-total-depts" class="text-2xl sm:text-3xl font-extrabold text-conductTeal mt-1">0</div>
+            <div class="text-[11px] text-slate-500">แห่ง</div>
+          </div>
+          <div class="pixel-card p-4 bg-gradient-to-b from-purple-50 to-white">
+            <div class="text-xs font-bold text-slate-500">⭐ ค่าเฉลี่ย EXP</div>
+            <div id="kpi-avg-exp" class="text-2xl sm:text-3xl font-extrabold text-idealAmber mt-1">0</div>
+            <div class="text-[11px] text-slate-500">คะแนนประสบการณ์</div>
+          </div>
+        </div>
+
+        <!-- 3 Horizontal Bar Charts -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+          <div class="pixel-card p-4 sm:p-5 space-y-3">
+            <h3 class="text-sm sm:text-base font-extrabold text-ink flex items-center gap-1.5">
+              <span>🏛️</span><span>Top 10 สังกัดที่เข้าร่วมมากที่สุด</span>
+            </h3>
+            <div id="chart-departments" class="space-y-2.5 text-xs"></div>
+          </div>
+          <div class="pixel-card p-4 sm:p-5 space-y-3">
+            <h3 class="text-sm sm:text-base font-extrabold text-ink flex items-center gap-1.5">
+              <span>💼</span><span>ผู้เข้าร่วมแยกตามตำแหน่ง</span>
+            </h3>
+            <div id="chart-positions" class="space-y-2.5 text-xs"></div>
+          </div>
+          <div class="pixel-card p-4 sm:p-5 space-y-3">
+            <h3 class="text-sm sm:text-base font-extrabold text-ink flex items-center gap-1.5">
+              <span>⭐</span><span>ผู้เข้าร่วมแยกตามระดับ</span>
+            </h3>
+            <div id="chart-levels" class="space-y-2.5 text-xs"></div>
+          </div>
+        </div>
+
+        <!-- Department Summary Table (No Personal Names) -->
+        <div class="pixel-card p-4 sm:p-5 space-y-3">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+            <div>
+              <h3 class="text-base font-extrabold text-ink flex items-center gap-2">
+                <span>🏛️</span><span>จำนวนผู้เข้าร่วมกิจกรรมแยกตามสำนักทั้งหมด</span>
+              </h3>
+              <p class="text-[11px] text-slate-500 mt-0.5">แสดงสรุปจำนวนผู้เข้าร่วมและคะแนนเฉลี่ยรายสังกัด (ไม่เปิดเผยชื่อรายบุคคล)</p>
+            </div>
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
+              <label class="inline-flex items-center gap-1.5 text-xs font-bold text-slate-700 bg-cream border-2 border-ink rounded-xl px-3 py-1.5 cursor-pointer select-none whitespace-nowrap">
+                <input id="dept-only-active" type="checkbox" onchange="renderDepartmentSummaryTable()" class="accent-saoRed w-3.5 h-3.5 cursor-pointer" />
+                <span>เฉพาะสำนักที่มีผู้เข้าร่วม</span>
+              </label>
+              <input
+                id="dashboard-table-search"
+                type="text"
+                oninput="renderDepartmentSummaryTable()"
+                placeholder="🔍 ค้นหาชื่อสำนัก / จังหวัด..."
+                class="w-full sm:w-64 bg-cream border-2 border-ink rounded-xl px-3.5 py-2 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-saoGold"
+              />
+            </div>
+          </div>
+
+          <div class="overflow-x-auto border-2 border-ink rounded-xl max-h-[460px] overflow-y-auto touch-scroll">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead class="sticky top-0 z-10">
+                <tr class="bg-ink text-white">
+                  <th class="py-2.5 px-3 font-bold whitespace-nowrap w-16 text-center">ลำดับ</th>
+                  <th class="py-2.5 px-3 font-bold">สังกัด / สำนัก</th>
+                  <th class="py-2.5 px-3 font-bold whitespace-nowrap text-center">ผู้เข้าร่วม (คน)</th>
+                  <th class="py-2.5 px-3 font-bold whitespace-nowrap text-center">คะแนนเกมเฉลี่ย</th>
+                  <th class="py-2.5 px-3 font-bold whitespace-nowrap text-center">ค่าเฉลี่ย EXP</th>
+                </tr>
+              </thead>
+              <tbody id="dashboard-table-body" class="divide-y divide-slate-200 bg-white"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Whistleblowing / Ethics Complaint Box -->
+      <div class="pixel-card p-5 sm:p-6 bg-gradient-to-r from-red-50 via-white to-amber-50">
+        <div class="flex flex-col md:flex-row items-center gap-5">
+          <div id="report-megaphone-sprite" class="shrink-0 bg-white border-2 border-ink rounded-2xl p-3 shadow-[3px_3px_0px_#1E293B]"></div>
+          <div class="space-y-2 text-center md:text-left">
+            <h3 class="text-lg font-extrabold text-saoRed">
+              ช่องทางร้องเรียน / แจ้งเบาะแสการฝ่าฝืนมาตรฐานทางจริยธรรม
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-700 font-body leading-relaxed">
+              ผู้ที่ประสงค์จะร้องเรียนหรือแจ้งเบาะแส หรือได้รับความเดือดร้อน หรือเสียหาย หรือพบเห็น หรือสงสัยว่าเจ้าหน้าที่หรือบุคลากรอื่นของสำนักงานการตรวจเงินแผ่นดิน กระทำการหรือมีพฤติการณ์อันเป็นการฝ่าฝืนหรือไม่ปฏิบัติตามข้อกำหนดทางจริยธรรม
+              สามารถยื่นเรื่องร้องเรียนด้วยตนเองได้ที่ <strong>กลุ่มงานวินัยและคุ้มครองจริยธรรม สำนักบริหารทรัพยากรบุคคล (สบท.)</strong>
+            </p>
+            <div class="flex flex-wrap justify-center md:justify-start gap-2 pt-1 text-xs font-bold">
+              <span class="px-3 py-1.5 bg-white border-2 border-ink rounded-xl">📞 02-271-8000 # 1205</span>
+              <span class="px-3 py-1.5 bg-white border-2 border-ink rounded-xl">✉️ hrm@oag.go.th</span>
+              <span class="px-3 py-1.5 bg-white border-2 border-ink rounded-xl">🌐 www.hr-sao.audit.go.th</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="bg-ink text-amber-50 border-t-[3px] border-saoGold py-5 px-4 text-center text-xs">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+      <div class="font-bold">
+        สำนักงานการตรวจเงินแผ่นดิน • สำนักบริหารทรัพยากรบุคคล (สบท.)
+      </div>
+      <div class="text-slate-300">
+        www.audit.go.th • www.hr-sao.audit.go.th • โทร. 02-271-8000 # 1204, 1205
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       MODAL 1: ETHICS CARD DETAIL (DOS VS DON'TS)
+       ===================================================================== -->
+  <div id="ethics-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-end sm:items-center justify-center p-2 sm:p-5 overscroll-contain">
+    <div class="pixel-card w-full max-w-2xl max-h-[85dvh] sm:max-h-[88dvh] flex flex-col overflow-hidden animate-pop relative">
+      <!-- Fixed Header -->
+      <div class="shrink-0 p-4 sm:p-5 pb-3 border-b-2 border-dashed border-slate-200 bg-white relative">
+        <button onclick="closeEthicsModal()" class="absolute top-3.5 right-3.5 pixel-btn bg-white w-9 h-9 font-extrabold text-sm flex items-center justify-center">✕</button>
+        <div id="modal-badge" class="inline-block px-3 py-1 rounded-full text-xs font-extrabold border-2 border-ink mb-1.5"></div>
+        <h3 id="modal-rhyme" class="text-lg sm:text-2xl font-extrabold text-saoRed pr-11 leading-snug"></h3>
+      </div>
+
+      <!-- Scrollable Middle Content (Smooth on Mobile) -->
+      <div id="modal-scroll-body" class="flex-1 min-h-0 overflow-y-auto touch-scroll p-4 sm:p-5 space-y-4 bg-white">
+        <p id="modal-full-title" class="text-xs sm:text-sm font-bold text-slate-700 bg-cream border-2 border-ink rounded-xl p-3 leading-relaxed"></p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 sm:gap-4">
+          <!-- Dos -->
+          <div class="bg-emerald-50 border-2 border-dosGreen rounded-2xl p-3.5 sm:p-4">
+            <div class="font-extrabold text-dosGreen text-sm sm:text-base flex items-center gap-1.5 mb-2">
+              <span>✔</span><span>ข้อควรทำ (Dos)</span>
+            </div>
+            <ul id="modal-dos-list" class="space-y-1.5 text-xs sm:text-sm text-slate-800 font-body list-disc pl-5"></ul>
+          </div>
+          <!-- Don'ts -->
+          <div class="bg-red-50 border-2 border-dontRed rounded-2xl p-3.5 sm:p-4">
+            <div class="font-extrabold text-dontRed text-sm sm:text-base flex items-center gap-1.5 mb-2">
+              <span>✖</span><span>ข้อไม่ควรทำ (Don'ts)</span>
+            </div>
+            <ul id="modal-donts-list" class="space-y-1.5 text-xs sm:text-sm text-slate-800 font-body list-disc pl-5"></ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fixed Footer (Always Visible & Tappable on Mobile) -->
+      <div class="shrink-0 p-3.5 sm:p-4 bg-cream border-t-2 border-dashed border-slate-300 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+        <span id="modal-learned-status" class="text-xs font-bold text-slate-600 text-center sm:text-left"></span>
+        <button id="modal-claim-btn" onclick="claimEthicsCard()" class="w-full sm:w-auto pixel-btn bg-saoGold text-ink px-5 py-2.5 text-sm font-extrabold">
+          ✨ อ่านเข้าใจแล้ว! รับ +10 EXP
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       APPLICATION JAVASCRIPT
+       ===================================================================== -->
+  <script>
+    /* =====================================================================
+       0. BACKEND ENDPOINT CONFIGURATION
+       วาง Web App URL จาก Google Apps Script ที่ Deploy แล้วที่นี่
+       (หากปล่อยว่างไว้ ระบบจะใช้รายชื่อสังกัด/ตำแหน่ง/ระดับในตัว และข้อมูลตัวอย่างบนแดชบอร์ด)
+       ===================================================================== */
+    const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwT8QryKkDRbMsejL0vvHfQcdhL4Cn7obIHrT2PJgXFZlrzgUP5C9JE3Qg9xxavwa4e/exec";
+
+    /* =====================================================================
+       1. 8-BIT WEB AUDIO API SOUND ENGINE (SEPARATE BGM & SFX)
+       ===================================================================== */
+    const SoundFX = (() => {
+      let ctx = null;
+      let bgmMasterGain = null;
+      let bgmFilter = null;
+      let sfxEnabled = true;
+      let bgmEnabled = false;
+      let bgmVolume = 0.7;
+      let bgmTimer = null;
+      let bgmStep = 0;
+
+      // Cozy Nintendo-style pentatonic chiptune melody & bassline (Hz)
+      const MELODY = [
+        523.25, 659.25, 783.99, 659.25, 880.00, 783.99, 659.25, 587.33,
+        523.25, 587.33, 659.25, 783.99, 659.25, 0,      587.33, 0,
+        523.25, 659.25, 783.99, 1046.5, 880.00, 783.99, 659.25, 783.99,
+        659.25, 587.33, 523.25, 587.33, 523.25, 0,      0,      0,
+      ];
+
+      const BASS = [
+        261.63, 0, 196.00, 0, 220.00, 0, 196.00, 0,
+        174.61, 0, 261.63, 0, 196.00, 0, 196.00, 0,
+        261.63, 0, 196.00, 0, 220.00, 0, 196.00, 0,
+        174.61, 0, 196.00, 0, 261.63, 0, 261.63, 0,
+      ];
+
+      function ensureCtx() {
+        if (!ctx) {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (AudioCtx) {
+            ctx = new AudioCtx();
+            // Dedicated BGM bus with warm low-pass filter so 8-bit sounds cozy & clear
+            bgmFilter = ctx.createBiquadFilter();
+            bgmFilter.type = 'lowpass';
+            bgmFilter.frequency.setValueAtTime(2200, ctx.currentTime);
+
+            bgmMasterGain = ctx.createGain();
+            bgmMasterGain.gain.setValueAtTime(bgmVolume, ctx.currentTime);
+
+            bgmFilter.connect(bgmMasterGain);
+            bgmMasterGain.connect(ctx.destination);
+          }
+        }
+        if (ctx && ctx.state === 'suspended') {
+          ctx.resume().catch(() => {});
+        }
+        return ctx;
+      }
+
+      function playTone(freq, duration, type = 'triangle', volume = 0.1, delay = 0) {
+        try {
+          const audio = ensureCtx();
+          if (!audio) return;
+          const now = audio.currentTime + delay;
+          const osc = audio.createOscillator();
+          const gain = audio.createGain();
+          osc.type = type;
+          osc.frequency.setValueAtTime(freq, now);
+          gain.gain.setValueAtTime(0.0001, now);
+          gain.gain.linearRampToValueAtTime(volume, now + 0.015);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+          osc.connect(gain);
+          gain.connect(audio.destination);
+          osc.start(now);
+          osc.stop(now + duration + 0.02);
+        } catch (_) {}
+      }
+
+      function playBGMNote(freq, duration, type, peakVol) {
+        try {
+          const audio = ensureCtx();
+          if (!audio || !bgmFilter) return;
+          const now = audio.currentTime;
+          const osc = audio.createOscillator();
+          const gain = audio.createGain();
+          osc.type = type;
+          osc.frequency.setValueAtTime(freq, now);
+
+          // Warm Nintendo-style ADSR envelope (audible & smooth)
+          gain.gain.setValueAtTime(0.0001, now);
+          gain.gain.linearRampToValueAtTime(peakVol, now + 0.02);
+          gain.gain.setValueAtTime(peakVol * 0.78, now + duration * 0.6);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+          osc.connect(gain);
+          gain.connect(bgmFilter);
+          osc.start(now);
+          osc.stop(now + duration + 0.03);
+        } catch (_) {}
+      }
+
+      function tickBGM() {
+        if (!bgmEnabled) return;
+        const idx = bgmStep % MELODY.length;
+        const lead = MELODY[idx];
+        const bass = BASS[idx];
+
+        if (lead > 0) {
+          playBGMNote(lead, 0.25, 'triangle', 0.26);
+          playBGMNote(lead, 0.18, 'square', 0.055);
+        }
+        if (bass > 0) {
+          playBGMNote(bass, 0.34, 'triangle', 0.16);
+        }
+        bgmStep++;
+      }
+
+      function startBGM() {
+        stopBGM();
+        bgmEnabled = true;
+        const audio = ensureCtx();
+        if (audio && bgmMasterGain) {
+          bgmMasterGain.gain.setTargetAtTime(bgmVolume, audio.currentTime, 0.02);
+        }
+        // Play first note immediately inside user interaction to unlock browser audio
+        tickBGM();
+        bgmTimer = setInterval(tickBGM, 290);
+      }
+
+      function stopBGM() {
+        bgmEnabled = false;
+        if (bgmTimer) {
+          clearInterval(bgmTimer);
+          bgmTimer = null;
+        }
+      }
+
+      function setBGMVolumeLevel(vol01) {
+        bgmVolume = Math.max(0, Math.min(1, Number(vol01) || 0));
+        if (ctx && bgmMasterGain) {
+          bgmMasterGain.gain.setTargetAtTime(bgmVolume, ctx.currentTime, 0.02);
+        }
+      }
+
+      return {
+        isSFXOn: () => sfxEnabled,
+        isBGMOn: () => bgmEnabled,
+        getBGMVolume: () => bgmVolume,
+        setSFX: (val) => { sfxEnabled = !!val; },
+        setBGMVolume: setBGMVolumeLevel,
+        startBGM,
+        stopBGM,
+        click: () => { if (sfxEnabled) playTone(660, 0.07, 'square', 0.05); },
+        openCard: () => {
+          if (!sfxEnabled) return;
+          playTone(523.25, 0.08, 'triangle', 0.08, 0);
+          playTone(783.99, 0.11, 'triangle', 0.08, 0.06);
+        },
+        correct: () => {
+          if (!sfxEnabled) return;
+          playTone(523.25, 0.09, 'square', 0.06, 0);
+          playTone(659.25, 0.09, 'square', 0.06, 0.08);
+          playTone(783.99, 0.16, 'square', 0.06, 0.16);
+        },
+        wrong: () => {
+          if (!sfxEnabled) return;
+          playTone(260, 0.12, 'sawtooth', 0.06, 0);
+          playTone(195, 0.22, 'sawtooth', 0.06, 0.11);
+        },
+        exp: () => {
+          if (!sfxEnabled) return;
+          playTone(587.33, 0.08, 'triangle', 0.09, 0);
+          playTone(880, 0.14, 'triangle', 0.09, 0.07);
+        },
+        levelUp: () => {
+          if (!sfxEnabled) return;
+          [523.25, 659.25, 783.99, 1046.5].forEach((f, idx) => {
+            playTone(f, 0.14, 'square', 0.06, idx * 0.09);
+          });
+        },
+      };
+    })();
+
+    function updateBGMUI() {
+      const isOn = SoundFX.isBGMOn();
+      const pct = Math.round(SoundFX.getBGMVolume() * 100);
+      const iconEl = document.getElementById('bgm-icon');
+      const btnEl = document.getElementById('bgm-toggle-btn');
+      const powerBtn = document.getElementById('bgm-power-btn');
+      const sliderEl = document.getElementById('bgm-volume-slider');
+      const labelEl = document.getElementById('bgm-vol-label');
+
+      const active = isOn && pct > 0;
+      if (iconEl) iconEl.textContent = active ? '🎵' : '🔇';
+      if (btnEl) {
+        btnEl.classList.toggle('bg-amber-100', active);
+        btnEl.classList.toggle('bg-white', !active);
+        btnEl.classList.toggle('text-saoRed', active);
+      }
+      if (powerBtn) {
+        powerBtn.className = active
+          ? 'w-full pixel-btn bg-saoRed text-white py-2 px-3 text-xs font-extrabold flex items-center justify-center gap-1.5'
+          : 'w-full pixel-btn bg-saoGold text-ink py-2 px-3 text-xs font-extrabold flex items-center justify-center gap-1.5';
+        powerBtn.innerHTML = active
+          ? '<span>⏹</span><span>ปิดเพลงพื้นหลัง</span>'
+          : '<span>▶</span><span>เปิดเพลงพื้นหลัง</span>';
+      }
+      if (sliderEl && Number(sliderEl.value) !== pct) sliderEl.value = pct;
+      if (labelEl) labelEl.textContent = `${pct}%`;
+    }
+
+    function toggleBGMPopover(event) {
+      if (event) event.stopPropagation();
+      const pop = document.getElementById('bgm-popover');
+      if (!pop) return;
+      pop.classList.toggle('hidden');
+      SoundFX.click();
+    }
+
+    function closeBGMPopover() {
+      const pop = document.getElementById('bgm-popover');
+      if (pop) pop.classList.add('hidden');
+    }
+
+    function setBGMVolume(valPercent) {
+      const pct = Math.max(0, Math.min(100, Number(valPercent) || 0));
+      SoundFX.setBGMVolume(pct / 100);
+      try { localStorage.setItem('sao_ethics_bgm_vol', String(pct)); } catch (_) {}
+
+      if (pct === 0 && SoundFX.isBGMOn()) {
+        SoundFX.stopBGM();
+      } else if (pct > 0 && !SoundFX.isBGMOn()) {
+        SoundFX.startBGM();
+      }
+      updateBGMUI();
+    }
+
+    function toggleBGM() {
+      if (SoundFX.isBGMOn()) {
+        SoundFX.stopBGM();
+        updateBGMUI();
+        showToast('ปิดเสียงเพลงพื้นหลังแล้ว', 'bg-white text-ink');
+      } else {
+        // Ensure audible volume if previously dragged to 0
+        if (SoundFX.getBGMVolume() === 0) {
+          SoundFX.setBGMVolume(0.7);
+          try { localStorage.setItem('sao_ethics_bgm_vol', '70'); } catch (_) {}
+        }
+        SoundFX.startBGM();
+        updateBGMUI();
+        showToast('เปิดเสียงเพลงพื้นหลัง 8-bit แล้ว 🎵', 'bg-amber-100 text-ink');
+      }
+    }
+
+    function toggleSFX() {
+      const next = !SoundFX.isSFXOn();
+      SoundFX.setSFX(next);
+      document.getElementById('sfx-icon').textContent = next ? '🔊' : '🔈';
+      const btn = document.getElementById('sfx-toggle-btn');
+      btn.classList.toggle('bg-emerald-50', next);
+      btn.classList.toggle('bg-white', !next);
+      if (next) SoundFX.click();
+    }
+
+    /* =====================================================================
+       2. FONT SIZE ACCESSIBILITY CONTROLLER (3 LEVELS)
+       ===================================================================== */
+    function setFontScale(scale) {
+      const root = document.documentElement;
+      root.classList.remove('font-scale-md', 'font-scale-lg');
+      if (scale === 'md') root.classList.add('font-scale-md');
+      if (scale === 'lg') root.classList.add('font-scale-lg');
+
+      ['sm', 'md', 'lg'].forEach((s) => {
+        const btn = document.getElementById(`font-btn-${s}`);
+        if (!btn) return;
+        if (s === scale) {
+          btn.classList.add('bg-saoRed', 'text-white');
+          btn.classList.remove('text-ink', 'hover:bg-cream');
+        } else {
+          btn.classList.remove('bg-saoRed', 'text-white');
+          btn.classList.add('text-ink', 'hover:bg-cream');
+        }
+      });
+
+      try { localStorage.setItem('sao_ethics_font_scale', scale); } catch (_) {}
+      SoundFX.click();
+    }
+
+    /* =====================================================================
+       3. HIGH-RES CUTE CHIBI PIXEL ART SVG SPRITE ENGINE (NINTENDO STYLE 32x32)
+       ===================================================================== */
+    const PIXEL_PALETTE = {
+      K: '#23192D', // Soft deep plum-navy Nintendo outline
+      V: '#27272A', // SAO Black Vest
+      v: '#3F3F46', // Vest collar / hem highlight
+      Z: '#71717A', // Vest zipper metallic
+      H: '#2C2230', // Boy's dark soft-black hair
+      b: '#524563', // Boy's anime hair shine
+      h: '#5D3A29', // Girl's warm chestnut-brown hair
+      A: '#9C6B4F', // Girl's anime hair highlight
+      S: '#FFE0C2', // Bright warm peach skin
+      s: '#F3C19D', // Soft skin shadow under bangs/chin
+      P: '#FF9EBB', // Cute Nintendo rosy cheeks
+      E: '#2E1E2B', // Friendly warm dark eyes / smiling eye line
+      M: '#D95D67', // Cute rosy smile
+      m: '#B83240', // Joyful open laugh mouth
+      R: '#991B1B', // SAO Crimson Red Emblem
+      G: '#D9A01C', // SAO Gold
+      Y: '#FACC15', // Bright Gold (สตง. embroidery & sparkles)
+      W: '#FFFFFF', // Crisp White Shirt & Eye Sparkle
+      w: '#E2E8F0', // White Shirt subtle shadow
+      D: '#1F2937', // Black Trousers / Pleated Skirt
+      d: '#374151', // Skirt / Trousers highlight
+      U: '#3E2723', // Cute shoes
+      f: '#DC2626', // Thai Flag Red
+      B: '#1E3A8A', // Thai Flag Navy Blue
+      L: '#60A5FA', // Light Blue (Sweatdrop / Magnifier Glass)
+      T: '#0F766E', // Teal
+      C: '#94A3B8', // Metallic gray
+      Q: '#E59866', // Warm accent
+    };
+
+    const SPRITES = {
+      // 1. น้องตรวจ (32x32 Nintendo Chibi - Smiling Eyes & Face, SAO Vest)
+      boyMascot: [
+        '..........KKKKKKKKKKKK..........',
+        '........KKHHHHHHHHHHHHKK........',
+        '.......KHHbbbbHHHHbbbbHHK.......',
+        '......KHHHHHHHHHHHHHHHHHHK......',
+        '.....KHHHbbHHHHHHHHHHbbHHHK.....',
+        '.....KHHHHHHHHHHHHHHHHHHHHK.....',
+        '.....KHHHHKHHHKHHHKHHKHHHHK.....',
+        '.....KHHHKsSSSsSSSsSSsKHHHK.....',
+        '.....KHHKsSSSSSSSSSSSSsKHHK.....',
+        '....KSHHKSSSSSSSSSSSSSSKHHSK....',
+        '....KSKKSSSEESSSSSSEESSSKKSK....',
+        '....KSKKSSESSESSSSESSESSKKSK....',
+        '.....KKKSPPSSSMSSMSSSPPSKKK.....',
+        '......KKSSSSSSSMMSSSSSSSKK......',
+        '.......KKssssssssssssssKK.......',
+        '.........KKWWWWKKWWWWKK.........',
+        '.....KKWWKVVVVvZZvVVVVKWWKK.....',
+        '.....KWWwKVVVVVZZVVVVVKwWWK.....',
+        '.....KWWwKVYYYVZZVVGRVKwWWK.....',
+        '.....KWWwKVVVVVZZVVRRVKwWWK.....',
+        '.....KSSSKVVVVVZZVVVVVKSSSK.....',
+        '.......KKKVVVVVZZVVVVVKKK.......',
+        '.........KvvvvvZZvvvvvK.........',
+        '.........KDDDDDDDDDDDDK.........',
+        '.........KDDDDdKKdDDDDK.........',
+        '.........KDDDDK..KDDDDK.........',
+        '.........KDDDDK..KDDDDK.........',
+        '.........KDDDDK..KDDDDK.........',
+        '........KKUUUUK..KUUUUKK........',
+        '........KUUUUUK..KUUUUUK........',
+        '........KKKKKKK..KKKKKKK........',
+        '................................',
+      ],
+      // 1b. น้องตรวจ (ดีใจ/ฉลอง - Nintendo Yay Pose)
+      boyCheer: [
+        '..Y.......KKKKKKKKKKKK.......Y..',
+        '.YYY....KKHHHHHHHHHHHHKK....YYY.',
+        '..Y....KHHbbbbHHHHbbbbHHK....Y..',
+        '......KHHHHHHHHHHHHHHHHHHK......',
+        '.....KHHHbbHHHHHHHHHHbbHHHK.....',
+        '.....KHHHHHHHHHHHHHHHHHHHHK.....',
+        '.....KHHHHKHHHKHHHKHHKHHHHK.....',
+        '.....KHHHKsSSSsSSSsSSsKHHHK.....',
+        '.....KHHKsSSSSSSSSSSSSsKHHK.....',
+        '....KSHHKSSSSSSSSSSSSSSKHHSK....',
+        '....KSKKSSSEESSSSSSEESSSKKSK....',
+        '..KKKSKKSSESSESSSSESSESSKKSKKK..',
+        '.KSSSKKKSPPSSSMMMMSSSPPSKKKSSSK.',
+        '.KWWwKKKSSSSSSMmmMSSSSSSKKKwWWK.',
+        '..KWWwKKKssssssssssssssKKKwWWK..',
+        '...KWWwKKKWWWWKKKKWWWWKKKwWWK...',
+        '....KKWWKKVVVVvZZvVVVVKKWWKK....',
+        '......KKKKVVVVVZZVVVVVKKKK......',
+        '.........KVYYYVZZVVGRVK.........',
+        '.........KVVVVVZZVVRRVK.........',
+        '.........KVVVVVZZVVVVVK.........',
+        '.........KVVVVVZZVVVVVK.........',
+        '.........KvvvvvZZvvvvvK.........',
+        '.........KDDDDDDDDDDDDK.........',
+        '.........KDDDDdKKdDDDDK.........',
+        '........KDDDDK....KDDDDK........',
+        '........KDDDDK....KDDDDK........',
+        '.......KKUUUUK....KUUUUKK.......',
+        '.......KUUUUUK....KUUUUUK.......',
+        '.......KKKKKKK....KKKKKKK.......',
+        '................................',
+        '................................',
+      ],
+      // 1c. น้องตรวจ (ให้กำลังใจ - Glossy Cute Eyes + Sweatdrop)
+      boyOops: [
+        '..........KKKKKKKKKKKK..........',
+        '........KKHHHHHHHHHHHHKK........',
+        '.......KHHbbbbHHHHbbbbHHK.......',
+        '......KHHHHHHHHHHHHHHHHHHK......',
+        '.....KHHHbbHHHHHHHHHHbbHHHK.....',
+        '.....KHHHHHHHHHHHHHHHHHHHHK.....',
+        '.....KHHHHKHHHKHHHKHHKHHHHK.....',
+        '.....KHHHKsSSSsSSSsSSsKHHHK..L..',
+        '.....KHHKsSSSSSSSSSSSSsKHHK.LLL.',
+        '....KSHHKSSSSSSSSSSSSSSKHHSK.L..',
+        '....KSKKSSSWESSSSSSWESSSKKSK....',
+        '....KSKKSSSEESSSSSSEESSSKKSK....',
+        '.....KKKSPPSSSSMMSSSSPPSKKK.....',
+        '......KKSSSSSSSMMSSSSSSSKK......',
+        '.......KKssssssssssssssKK.......',
+        '.........KKWWWWKKWWWWKK.........',
+        '.....KKWWKVVVVvZZvVVVVKWWKK.....',
+        '.....KWWwKVVVVVZZVVVVVKwWWK.....',
+        '.....KWWwKVYYYVZZVVGRVKwWWK.....',
+        '.....KWWwKVVVVVZZVVRRVKwWWK.....',
+        '.....KSSSKVVVVVZZVVVVVKSSSK.....',
+        '.......KKKVVVVVZZVVVVVKKK.......',
+        '.........KvvvvvZZvvvvvK.........',
+        '.........KDDDDDDDDDDDDK.........',
+        '.........KDDDDdKKdDDDDK.........',
+        '.........KDDDDK..KDDDDK.........',
+        '.........KDDDDK..KDDDDK.........',
+        '.........KDDDDK..KDDDDK.........',
+        '........KKUUUUK..KUUUUKK........',
+        '........KUUUUUK..KUUUUUK........',
+        '........KKKKKKK..KKKKKKK........',
+        '................................',
+      ],
+      // 2. น้องเที่ยงธรรม (32x32 Nintendo Chibi - Smiling Eyes & Face, SAO Vest)
+      girlMascot: [
+        '..........KKKKKKKKKKKK..........',
+        '........KKhhhhhhhhhhhhKK........',
+        '.......KhhAAAAhhhhAAAAhhK.......',
+        '......KhhhhhhhhhhhhhhhhhhK......',
+        '.....KhhhAAhhhhhhhhhhAAhhhK.....',
+        '....KhhhhhhhhhhhhhhhhhhhhhhK....',
+        '....KhhhhKhhhKhhhhKhhhKhhhhK....',
+        '....KhhhKsSSSsSSSSsSSSsKhhhK....',
+        '....KhhhKSSSSSSSSSSSSSSKhhhK....',
+        '....KhhKSSSSSSSSSSSSSSSSKhhK....',
+        '....KhhKSSSEESSSSSSEESSSKhhK....',
+        '....KhhKSSESSESSSSESSESSKhhK....',
+        '....KhhKSPPSSSMSSMSSSPPSKhhK....',
+        '....KhhKKSSSSSSMMSSSSSSKKhhK....',
+        '.....KhhhKKssssssssssKKhhhK.....',
+        '.....KKKKKKWWWWKKWWWWKKKKKK.....',
+        '.....KKWWKVVVVvZZvVVVVKWWKK.....',
+        '.....KWWwKVVVVVZZVVVVVKwWWK.....',
+        '.....KWWwKVYYYVZZVVGRVKwWWK.....',
+        '.....KWWwKVVVVVZZVVRRVKwWWK.....',
+        '.....KSSSKVVVVVZZVVVVVKSSSK.....',
+        '.......KKKVVVVVZZVVVVVKKK.......',
+        '.........KvvvvvZZvvvvvK.........',
+        '........KDDDDDDDDDDDDDDK........',
+        '.......KDDDDdDDDDDDdDDDDK.......',
+        '.......KDDDDdDDDDDDdDDDDK.......',
+        '.......KKKKKKKKKKKKKKKKKK.......',
+        '.........KSSSK....KSSSK.........',
+        '.........KWWWK....KWWWK.........',
+        '........KUUUUK....KUUUUK........',
+        '........KKKKKK....KKKKKK........',
+        '................................',
+      ],
+      // 2b. น้องเที่ยงธรรม (ดีใจ/ฉลอง - Nintendo Yay Pose)
+      girlCheer: [
+        '..Y.......KKKKKKKKKKKK.......Y..',
+        '.YYY....KKhhhhhhhhhhhhKK....YYY.',
+        '..Y....KhhAAAAhhhhAAAAhhK....Y..',
+        '......KhhhhhhhhhhhhhhhhhhK......',
+        '.....KhhhAAhhhhhhhhhhAAhhhK.....',
+        '....KhhhhhhhhhhhhhhhhhhhhhhK....',
+        '....KhhhhKhhhKhhhhKhhhKhhhhK....',
+        '....KhhhKsSSSsSSSSsSSSsKhhhK....',
+        '....KhhhKSSSSSSSSSSSSSSKhhhK....',
+        '....KhhKSSSSSSSSSSSSSSSSKhhK....',
+        '....KhhKSSSEESSSSSSEESSSKhhK....',
+        '..KKKhhKSSESSESSSSESSESSKhhKKK..',
+        '.KSSSKhKSPPSSSMMMMSSSPPSKhKSSSK.',
+        '.KWWwKKKSSSSSSMmmMSSSSSSKKKwWWK.',
+        '..KWWwKKKssssssssssssssKKKwWWK..',
+        '...KWWwKKKWWWWKKKKWWWWKKKwWWK...',
+        '....KKWWKKVVVVvZZvVVVVKKWWKK....',
+        '......KKKKVVVVVZZVVVVVKKKK......',
+        '.........KVYYYVZZVVGRVK.........',
+        '.........KVVVVVZZVVRRVK.........',
+        '.........KVVVVVZZVVVVVK.........',
+        '.........KVVVVVZZVVVVVK.........',
+        '.........KvvvvvZZvvvvvK.........',
+        '........KDDDDDDDDDDDDDDK........',
+        '.......KDDDDdDDDDDDdDDDDK.......',
+        '.......KKKKKKKKKKKKKKKKKK.......',
+        '........KSSSK......KSSSK........',
+        '........KWWWK......KWWWK........',
+        '.......KUUUUK......KUUUUK.......',
+        '.......KKKKKK......KKKKKK.......',
+        '................................',
+        '................................',
+      ],
+      // 2c. น้องเที่ยงธรรม (ให้กำลังใจ - Glossy Cute Eyes + Sweatdrop)
+      girlOops: [
+        '..........KKKKKKKKKKKK..........',
+        '........KKhhhhhhhhhhhhKK........',
+        '.......KhhAAAAhhhhAAAAhhK.......',
+        '......KhhhhhhhhhhhhhhhhhhK......',
+        '.....KhhhAAhhhhhhhhhhAAhhhK.....',
+        '....KhhhhhhhhhhhhhhhhhhhhhhK....',
+        '....KhhhhKhhhKhhhhKhhhKhhhhK....',
+        '....KhhhKsSSSsSSSSsSSSsKhhhK.L..',
+        '....KhhhKSSSSSSSSSSSSSSKhhhKLLL.',
+        '....KhhKSSSSSSSSSSSSSSSSKhhK.L..',
+        '....KhhKSSSWESSSSSSWESSSKhhK....',
+        '....KhhKSSSEESSSSSSEESSSKhhK....',
+        '....KhhKSPPSSSSMMSSSSPPSKhhK....',
+        '....KhhKKSSSSSSMMSSSSSSKKhhK....',
+        '.....KhhhKKssssssssssKKhhhK.....',
+        '.....KKKKKKWWWWKKWWWWKKKKKK.....',
+        '.....KKWWKVVVVvZZvVVVVKWWKK.....',
+        '.....KWWwKVVVVVZZVVVVVKwWWK.....',
+        '.....KWWwKVYYYVZZVVGRVKwWWK.....',
+        '.....KWWwKVVVVVZZVVRRVKwWWK.....',
+        '.....KSSSKVVVVVZZVVVVVKSSSK.....',
+        '.......KKKVVVVVZZVVVVVKKK.......',
+        '.........KvvvvvZZvvvvvK.........',
+        '........KDDDDDDDDDDDDDDK........',
+        '.......KDDDDdDDDDDDdDDDDK.......',
+        '.......KDDDDdDDDDDDdDDDDK.......',
+        '.......KKKKKKKKKKKKKKKKKK.......',
+        '.........KSSSK....KSSSK.........',
+        '.........KWWWK....KWWWK.........',
+        '........KUUUUK....KUUUUK........',
+        '........KKKKKK....KKKKKK........',
+        '................................',
+      ],
+      // 3. ตราชั่งทองคำ สตง. (Golden Justice Scale)
+      scaleGold: [
+        '......KK......',
+        '.....KYYK.....',
+        '..KKKKKKKKKK..',
+        '.KYYYYYYYYYYK.',
+        '..K..KGGK..K..',
+        '.K.K.KGGK.K.K.',
+        'K...KKGGKK...K',
+        'KYYYK.GG.KYYYK',
+        '.KKK..GG..KKK.',
+        '.....KGGK.....',
+        '....KYYYYK....',
+        '...KKKKKKKK...',
+      ],
+      // 4. ธงชาติไทย (Thai Flag)
+      thaiFlag: [
+        '.KK...........',
+        '.KCKKKKKKKKKK.',
+        '.KCKffffffffK.',
+        '.KCKWWWWWWWWK.',
+        '.KCKBBBBBBBBK.',
+        '.KCKBBBBBBBBK.',
+        '.KCKWWWWWWWWK.',
+        '.KCKffffffffK.',
+        '.KCKKKKKKKKKK.',
+        '.KCK..........',
+        '.KCK..........',
+        'KKKKK.........',
+      ],
+      // 5. แว่นขยายตรวจเงินแผ่นดิน (Magnifier)
+      magnifier: [
+        '...KKKKKK.....',
+        '..KLLLLLLK....',
+        '.KLLWWLLLLK...',
+        '.KLLWLLLLLK...',
+        '.KLLLLLLLLK...',
+        '..KLLLLLLK....',
+        '...KKKKKKK....',
+        '........KCK...',
+        '.........KCK..',
+        '..........KCK.',
+        '...........KK.',
+      ],
+      // 6. โล่หัวใจ (Heart Shield)
+      heartShield: [
+        '..KKKKKKKK..',
+        '.KLLLLLLLLK.',
+        '.KLEEKKEELK.',
+        '.KLEEEEEELK.',
+        '.KLEEEEEELK.',
+        '..KLEEEELK..',
+        '...KLEELK...',
+        '....KLLK....',
+        '.....KK.....',
+      ],
+      // 7. ถ้วยรางวัล (Trophy)
+      trophy: [
+        '..KKKKKKKKKK..',
+        'KKYYYYYYYYYYKK',
+        'K.KYYWWYYYYK.K',
+        'K.KYYYYYYYYK.K',
+        '.KKYYYYYYYYKK.',
+        '...KYYYYYYK...',
+        '....KKGGKK....',
+        '.....KGGK.....',
+        '....KYYYYK....',
+        '...KKKKKKKK...',
+      ],
+      // 8. โทรโข่งแจ้งเบาะแส (Megaphone)
+      megaphone: [
+        '........KK..',
+        '......KKRK..',
+        '....KKRRRK..',
+        '..KKRRRRRKY.',
+        '.KWWWRRRRK.Y',
+        '.KWWWRRRRK..',
+        '..KKRRRRRKY.',
+        '....KKRRRK..',
+        '...KK.KKRK..',
+        '...KCK..KK..',
+        '....KK......',
+      ],
+    };
+
+    function renderPixelSVG(spriteName, pixelSize = 4) {
+      const grid = SPRITES[spriteName];
+      if (!grid) return '';
+      const rows = grid.length;
+      const cols = grid[0].length;
+      const width = cols * pixelSize;
+      const height = rows * pixelSize;
+      let rects = '';
+      for (let y = 0; y < rows; y++) {
+        for (let x = 0; x < cols; x++) {
+          const ch = grid[y][x];
+          const color = PIXEL_PALETTE[ch];
+          if (color) {
+            rects += `<rect x="${x}" y="${y}" width="1" height="1" fill="${color}"/>`;
+          }
+        }
+      }
+      return `<svg class="pixel-art" width="${width}" height="${height}" viewBox="0 0 ${cols} ${rows}" xmlns="http://www.w3.org/2000/svg">${rects}</svg>`;
+    }
+
+    function mountStaticSprites() {
+      const mounts = [
+        ['hud-logo-sprite', 'scaleGold', 2.4],
+        ['hero-boy-sprite', 'boyMascot', 3.1],
+        ['hero-scale-sprite', 'scaleGold', 4.2],
+        ['hero-girl-sprite', 'girlMascot', 3.1],
+        ['pillar-flag-sprite', 'thaiFlag', 3.2],
+        ['pillar-mag-sprite', 'magnifier', 3.2],
+        ['pillar-shield-sprite', 'heartShield', 3.4],
+        ['deck-guide-sprite', 'girlMascot', 1.65],
+        ['arcade-start-sprite', 'boyMascot', 3.1],
+        ['arcade-mascot-sprite', 'boyMascot', 1.65],
+        ['arcade-trophy-sprite', 'trophy', 5.5],
+        ['form-mascot-sprite', 'girlMascot', 1.75],
+        ['dash-boy-sprite', 'boyCheer', 2.0],
+        ['dash-girl-sprite', 'girlCheer', 2.0],
+        ['report-megaphone-sprite', 'megaphone', 4],
+        ['buddy-sprite', 'boyMascot', 1.45],
+      ];
+      mounts.forEach(([id, sprite, size]) => {
+        const el = document.getElementById(id);
+        if (el) el.innerHTML = renderPixelSVG(sprite, size);
+      });
+    }
+
+    /* =====================================================================
+       3B. INTERACTIVE PIXEL GIMMICK DIALOGUES & COMPANION
+       ===================================================================== */
+    const BUDDY_TIPS = [
+      { who: 'น้องตรวจ', sprite: 'boyMascot', text: 'จำรหัสลับ 4-8-7 ง่าย ๆ: 4 อุดมการณ์ • 8 การปฏิบัติหน้าที่ • 7 วิถีดำรงตน ครับ!' },
+      { who: 'น้องเที่ยงธรรม', sprite: 'girlMascot', text: 'หากพบว่ามีญาติหรือส่วนได้ส่วนเสียในหน่วยรับตรวจ ต้องแจ้งผู้บังคับบัญชาทราบทันทีนะคะ!' },
+      { who: 'น้องตรวจ', sprite: 'boyCheer', text: 'No Gift Policy! ไม่รับเงินสด บัตรกำนัล หรือของขวัญจากการปฏิบัติหน้าที่ครับ' },
+      { who: 'น้องเที่ยงธรรม', sprite: 'girlCheer', text: 'ข้อมูลการตรวจสอบที่ยังไม่แล้วเสร็จคือ “ความลับราชการ” ห้ามนำไปเล่าหรือเผยแพร่เด็ดขาดค่ะ!' },
+      { who: 'น้องตรวจ', sprite: 'boyMascot', text: 'การแซวรูปร่างหน้าตาเพื่อนร่วมงานจนอึดอัด ถือเป็นพฤติกรรมคุกคามทางเพศ ไม่ควรทำนะครับ!' },
+      { who: 'น้องเที่ยงธรรม', sprite: 'girlMascot', text: 'ทำครบทั้ง 3 กิจกรรมแล้ว อย่าลืมไปบันทึกผลและดูสถิติผู้เข้าร่วมบนแดชบอร์ดนะคะ 📊' },
+    ];
+    let buddyTipIndex = 0;
+
+    function pokeMascot(who) {
+      SoundFX.openCard();
+      const targetId = who === 'boy' ? 'hero-boy-sprite' : 'hero-girl-sprite';
+      const el = document.getElementById(targetId);
+      const speechEl = document.getElementById('hero-mascot-speech');
+      if (el) {
+        el.innerHTML = renderPixelSVG(who === 'boy' ? 'boyCheer' : 'girlCheer', 3.1);
+        el.classList.remove('animate-jump');
+        void el.offsetWidth;
+        el.classList.add('animate-jump');
+        setTimeout(() => {
+          el.innerHTML = renderPixelSVG(who === 'boy' ? 'boyMascot' : 'girlMascot', 3.1);
+        }, 1200);
+      }
+      if (speechEl) {
+        const lines = who === 'boy'
+          ? [
+              '“น้องตรวจพร้อมลุยครับ! ไปลองเล่นเกม ใช่ หรือ ไม่? เก็บ +15 EXP กันเถอะ!”',
+              '“ใส่เสื้อกั๊ก สตง. แล้วต้องยึดมั่นความโปร่งใสและเป็นกลางนะครับ!”',
+              '“สะสมให้ครบ 350 EXP เพื่อปลดล็อกยศ ปรมาจารย์จริยธรรม สตง. กันเลย!”',
+            ]
+          : [
+              '“น้องเที่ยงธรรมเป็นกำลังใจให้ค่ะ! เปิดอ่านการ์ดครบ 19 ข้อรับไปเลย 190 EXP!”',
+              '“อย่าลืมลองทำภารกิจจำลอง 5 เคสจริงใน สตง. ด้วยนะคะ สนุกมากเลย!”',
+              '“ทำเสร็จแล้วไปบันทึกผลเข้าร่วมกิจกรรมและดูสถิติบนแดชบอร์ดได้เลยค่ะ 📊”',
+            ];
+        speechEl.innerHTML = lines[Math.floor(Math.random() * lines.length)];
+      }
+    }
+
+    function triggerBuddyTip() {
+      SoundFX.click();
+      const tip = BUDDY_TIPS[buddyTipIndex % BUDDY_TIPS.length];
+      buddyTipIndex++;
+      showBuddyMessage(tip.who, tip.text, tip.sprite);
+    }
+
+    function showBuddyMessage(name, text, spriteName = 'boyMascot') {
+      const bubble = document.getElementById('buddy-bubble');
+      const spriteEl = document.getElementById('buddy-sprite');
+      const nameEl = document.getElementById('buddy-name');
+      const textEl = document.getElementById('buddy-text');
+      if (!bubble || !spriteEl) return;
+      spriteEl.innerHTML = renderPixelSVG(spriteName, 1.45);
+      nameEl.textContent = name;
+      textEl.textContent = text;
+      bubble.classList.remove('hidden');
+      const btn = document.getElementById('pixel-buddy-btn');
+      if (btn) {
+        btn.classList.remove('animate-jump');
+        void btn.offsetWidth;
+        btn.classList.add('animate-jump');
+      }
+    }
+
+    function hideBuddyBubble() {
+      const bubble = document.getElementById('buddy-bubble');
+      if (bubble) bubble.classList.add('hidden');
+    }
+
+    /* =====================================================================
+       4. COMPLETE 19 ETHICS STANDARDS DATASET (4 - 8 - 7)
+       ===================================================================== */
+    const ETHICS_DATA = [
+      // --- 4 อุดมการณ์ ---
+      {
+        id: 'I1', category: 'ideal', catLabel: '4 อุดมการณ์ • ข้อ 1',
+        rhyme: 'สถาบันชาติ ศาสน์ กษัตริย์ ต้องยึดมั่น',
+        fullTitle: 'ต้องยึดมั่นในสถาบัน ชาติ ศาสนา พระมหากษัตริย์ และธำรงไว้ซึ่งการปกครองระบอบประชาธิปไตยอันมีพระมหากษัตริย์ทรงเป็นประมุขตามรัฐธรรมนูญแห่งราชอาณาจักรไทย',
+        dos: [
+          'ปฏิบัติตามรัฐธรรมนูญและกฎหมาย เคารพในความแตกต่างของการนับถือศาสนา',
+          'นำหลักธรรมตามศาสนาที่เคารพนับถือมาประกอบการปฏิบัติหน้าที่',
+          'มีความภูมิใจในความเป็นไทย',
+          'สนับสนุนและมีส่วนร่วมกับกิจกรรมเฉลิมพระเกียรติในโอกาสต่าง ๆ',
+          'วางตัวเป็นกลางทางการเมือง',
+        ],
+        donts: [
+          'แสดงการลบหลู่ ดูแคลน หรือด้อยค่าศาสนาใดศาสนาหนึ่ง',
+          'ประพฤติ ปฏิบัติตนและปฏิบัติหน้าที่โดยไม่คำนึงถึงความเสียหายที่อาจเกิดขึ้นต่อประเทศชาติ',
+        ],
+      },
+      {
+        id: 'I2', category: 'ideal', catLabel: '4 อุดมการณ์ • ข้อ 2',
+        rhyme: 'ประโยชน์ชาติต้องสำคัญกว่าสิ่งไหน',
+        fullTitle: 'ต้องยึดถือประโยชน์ส่วนรวมของประเทศชาติเหนือกว่าประโยชน์ส่วนตน',
+        dos: [
+          'ปฏิบัติหน้าที่โดยยึดถือประโยชน์ของราชการ ประชาชน และประเทศชาติเป็นหลัก',
+          'สามารถแยกเรื่องส่วนตัวออกจากหน้าที่การงาน',
+          'ปฏิบัติหน้าที่ราชการโดยยึดถือประโยชน์ส่วนรวมเหนือประโยชน์ส่วนตน',
+          'มีจิตอาสาโดยกระทำการอันเป็นประโยชน์ต่อส่วนรวม และมีส่วนร่วมในกิจกรรมจิตอาสาของหน่วยงาน',
+          'ถ่ายทอดองค์ความรู้ให้แก่ผู้ร่วมงานเพื่อประโยชน์สูงสุดขององค์กร',
+        ],
+        donts: [
+          'แสดงความเห็นแก่ตัว หรือเอาเปรียบผู้ร่วมปฏิบัติงาน',
+          'ละเลยหรือเพิกเฉยต่อปัญหาที่เกิดขึ้นในการปฏิบัติงาน',
+        ],
+      },
+      {
+        id: 'I3', category: 'ideal', catLabel: '4 อุดมการณ์ • ข้อ 3',
+        rhyme: 'ซื่อสัตย์ไม่แสวงหาประโยชน์ใด',
+        fullTitle: 'ต้องปฏิบัติหน้าที่ด้วยความซื่อสัตย์สุจริต ไม่แสวงหาประโยชน์มิชอบ เพื่อตนเองหรือผู้อื่น หรือมีพฤติการณ์ที่รู้เห็นหรือยินยอมให้ผู้อื่นใช้ตำแหน่งหน้าที่ของตนแสวงหาประโยชน์โดยมิชอบ',
+        dos: [
+          'ปฏิบัติหน้าที่อย่างตรงไปตรงมาตามกฎหมายและทำนองคลองธรรม โปร่งใส และตรวจสอบได้',
+          'ปฏิบัติหน้าที่ด้วยความจริงใจ ตรงไปตรงมา',
+          'ไม่แสวงหาผลประโยชน์โดยมิชอบ',
+          'ยับยั้งชั่งใจต่อผลประโยชน์ โดยคำนึงถึงเกียรติและศักดิ์ศรี',
+        ],
+        donts: [
+          'ใช้เวลาและทรัพยากรของทางราชการเพื่อแสวงหาผลประโยชน์ส่วนตัว',
+        ],
+      },
+      {
+        id: 'I4', category: 'ideal', catLabel: '4 อุดมการณ์ • ข้อ 4',
+        rhyme: 'ตำแหน่งต้องไม่นำไปเรียกสินบน',
+        fullTitle: 'ต้องไม่เรียก ไม่รับ หรือยอมจะรับทรัพย์สิน หรือประโยชน์อื่นใดในประการที่อาจจะทำให้กระทบกระเทือนต่อการปฏิบัติหน้าที่',
+        dos: [
+          'ไม่ใช้ตำแหน่งหน้าที่เพื่อให้ได้มาซึ่งผลประโยชน์ส่วนตัว',
+        ],
+        donts: [
+          'ใช้ตำแหน่งหน้าที่เรียก รับ ยอมจะรับ หรือดำเนินการอื่นใดเพื่อแสวงหาผลประโยชน์ส่วนตน',
+          'เสนอให้ หรือรับของขวัญใด ๆ ในรูปแบบของเงินสดหรือเทียบเท่าหรือการดูแลต่าง ๆ',
+        ],
+      },
+
+      // --- 8 การปฏิบัติหน้าที่ ---
+      {
+        id: 'D1', category: 'duty', catLabel: '8 การปฏิบัติหน้าที่ • ข้อ 1',
+        rhyme: 'ยึดมั่นในนโยบายมาตรฐาน',
+        fullTitle: 'ต้องปฏิบัติหน้าที่ตามนโยบายการตรวจเงินแผ่นดิน และหลักเกณฑ์มาตรฐานเกี่ยวกับการตรวจเงินแผ่นดิน',
+        dos: [
+          'ปฏิบัติหน้าที่ให้ถูกต้องตรงตามกฎหมาย นโยบายการตรวจเงินแผ่นดิน และหลักเกณฑ์มาตรฐานเกี่ยวกับการตรวจเงินแผ่นดิน',
+        ],
+        donts: [
+          'กระทำการอันขัดต่อกฎหมาย ระเบียบข้อบังคับ นโยบายการตรวจเงินแผ่นดิน และหลักเกณฑ์มาตรฐานเกี่ยวกับการตรวจเงินแผ่นดิน',
+        ],
+      },
+      {
+        id: 'D2', category: 'duty', catLabel: '8 การปฏิบัติหน้าที่ • ข้อ 2',
+        rhyme: 'ทำหน้าที่เต็มกำลังอย่างตั้งใจ',
+        fullTitle: 'ต้องปฏิบัติหน้าที่ราชการอย่างเต็มกำลังความสามารถ มีประสิทธิภาพและก่อให้เกิดประสิทธิผลแก่ทางราชการ',
+        dos: [
+          'ปฏิบัติงานด้วยความรอบคอบ ตั้งใจ และไม่เกี่ยงงอนงาน',
+          'ให้ความร่วมมือในการปฏิบัติงาน รวมทั้งคำนึงถึงผลสัมฤทธิ์ในการปฏิบัติหน้าที่',
+          'พัฒนาและศึกษาหาความรู้พัฒนาตนเองอย่างต่อเนื่องในการปฏิบัติหน้าที่ราชการ',
+        ],
+        donts: [
+          'แสดงความเบื่อหน่าย ไม่มุ่งมั่นและอดทนในการปฏิบัติงาน',
+          'ให้ความร่วมมือในการปฏิบัติงานแบบขอไปที ไม่ตรงตามวัตถุประสงค์ ละเลยกฎ ระเบียบ คำสั่ง และเป็นอุปสรรคในการปฏิบัติงาน',
+        ],
+      },
+      {
+        id: 'D3', category: 'duty', catLabel: '8 การปฏิบัติหน้าที่ • ข้อ 3',
+        rhyme: 'จรรยาบรรณต้องยึดถือปฏิบัติ',
+        fullTitle: 'ต้องปฏิบัติตามจรรยาบรรณและความรับผิดชอบในวิชาชีพการตรวจเงินแผ่นดินและมาตรฐานทางคุณธรรมจริยธรรมของสำนักงาน',
+        dos: [
+          'ปฏิบัติหน้าที่ด้วยความกล้าหาญในการแสดงความคิดเห็น หรือทักท้วง เมื่อเห็นว่าการกระทำหรือคำสั่งนั้นไม่ถูกต้อง',
+          'บันทึกหรือรายงานเหตุการณ์ที่ถูกต้องในรายงานการประชุมหรือรายงานเรื่องนั้นทุกกรณี',
+        ],
+        donts: [
+          'ปล่อยปละละเลย หรือเพิกเฉยเมื่อพบเห็นอันเป็นการกระทำที่เป็นความผิดหรือส่อเจตนาว่าปฏิบัติหน้าที่โดยมิชอบ หรือไม่โปร่งใส',
+        ],
+      },
+      {
+        id: 'D4', category: 'duty', catLabel: '8 การปฏิบัติหน้าที่ • ข้อ 4',
+        rhyme: 'ไม่เรียกรับทรัพย์สินอันมิควรได้',
+        fullTitle: 'ต้องไม่รับของขวัญของกำนัล ทรัพย์สิน หรือประโยชน์อื่นใด เว้นแต่เป็นการรับจากการให้โดยธรรมจรรยา',
+        dos: [
+          'ละเว้นการเรียก รับ ของขวัญ ของกำนัล ที่อาจส่งผลต่อการตัดสินใจหรือการปฏิบัติหน้าที่',
+        ],
+        donts: [
+          'แอบรับของขวัญ ของกำนัล หรือประโยชน์อื่นใดจากการปฏิบัติหน้าที่ทั้งทางตรงและทางอ้อม',
+        ],
+      },
+      {
+        id: 'D5', category: 'duty', catLabel: '8 การปฏิบัติหน้าที่ • ข้อ 5',
+        rhyme: 'แยกแยะได้ประโยชน์ชาติประโยชน์ตน',
+        fullTitle: 'ต้องไม่กระทำการอันเป็นการขัดกันระหว่างประโยชน์ส่วนตนกับประโยชน์ส่วนรวม ไม่ว่าทางตรงหรือทางอ้อม',
+        dos: [
+          'แจ้งผู้บังคับบัญชาทราบทุกกรณี หากมีส่วนได้ส่วนเสียในเรื่องที่ทำ',
+        ],
+        donts: [
+          'กระทำการอันเป็นการเอื้อประโยชน์แก่ตนเองหรือพวกพ้องอันเป็นการขัดกันระหว่างประโยชน์ส่วนตนกับประโยชน์ส่วนรวม',
+        ],
+      },
+      {
+        id: 'D6', category: 'duty', catLabel: '8 การปฏิบัติหน้าที่ • ข้อ 6',
+        rhyme: 'พร้อมให้ข้อมูลข่าวสารตามความจริง',
+        fullTitle: 'ต้องให้ข้อมูลข่าวสารตามข้อเท็จจริงแก่ประชาชนหรือสื่อมวลชนอันอยู่ในความรับผิดชอบของตนโดยถูกต้อง ครบถ้วน และไม่บิดเบือน',
+        dos: [
+          'ปฏิบัติต่อข้อมูลข่าวสารต่าง ๆ ด้วยความระมัดระวัง และให้เป็นไปตามวัตถุประสงค์อย่างเหมาะสม',
+          'ให้บริการผู้มาติดต่อขอข้อมูลข่าวสารอย่างครบถ้วน ถูกต้อง และเป็นธรรม',
+        ],
+        donts: [
+          'ปกปิด บิดเบือนข้อเท็จจริงหรือข้อมูลข่าวสารที่ให้บริการแก่ผู้มาติดต่อขอรับข้อมูลข่าวสาร',
+          'ปล่อยปละละเลย หรือเพิกเฉยเมื่อพบเห็นว่ามีข้อมูลข่าวสารที่เป็นความลับถูกเปิดเผยหรือนำไปใช้ในทางที่มิชอบ',
+        ],
+      },
+      {
+        id: 'D7', category: 'duty', catLabel: '8 การปฏิบัติหน้าที่ • ข้อ 7',
+        rhyme: 'ต้องรักษาความลับราชการ',
+        fullTitle: 'ต้องรักษาความลับของทางราชการตามกฎหมายและระเบียบแบบแผนของทางราชการ',
+        dos: [
+          'ปฏิบัติหน้าที่ให้เป็นไปตามกฎหมายที่เกี่ยวข้องกับการรักษาความลับของทางราชการในการดูแลรักษาข้อมูลข่าวสารที่เป็นความลับและความปลอดภัยของระบบสารสนเทศ',
+        ],
+        donts: [
+          'นำข้อมูลในการตรวจสอบที่ยังตรวจสอบไม่แล้วเสร็จไปเผยแพร่',
+        ],
+      },
+      {
+        id: 'D8', category: 'duty', catLabel: '8 การปฏิบัติหน้าที่ • ข้อ 8',
+        rhyme: 'อิสระ เป็นกลาง และโปร่งใส',
+        fullTitle: 'ต้องปฏิบัติหน้าที่อย่างอิสระ และปฏิบัติตามกฎหมาย ระเบียบแบบแผนของทางราชการโดยคำนึงถึงผลประโยชน์ของชาติ และของประชาชนโดยรวม',
+        dos: [
+          'ปฏิบัติงานอย่างสุจริตและเป็นธรรม',
+          'ปฏิบัติหน้าที่ด้วยความเป็นธรรม ปราศจากอคติ และไม่เลือกปฏิบัติ',
+        ],
+        donts: [
+          'มีอคติกับผู้รับตรวจอย่างหนึ่งอย่างใด',
+        ],
+      },
+
+      // --- 7 วิถีดำรงตน ---
+      {
+        id: 'C1', category: 'conduct', catLabel: '7 วิถีดำรงตน • ข้อ 1',
+        rhyme: 'ไม่เบียดบังเวลาราชการ',
+        fullTitle: 'อุทิศเวลาแก่ทางราชการ ไม่เบียดบังเวลาราชการไปประกอบธุรกิจเพื่อประโยชน์ส่วนตัว หรือผู้อื่น',
+        dos: [
+          'แยกเรื่องส่วนตัวออกจากหน้าที่การงาน ปฏิบัติงานให้เต็มประสิทธิภาพและเต็มความสามารถ',
+        ],
+        donts: [
+          'ใช้เวลาราชการเพื่อผลประโยชน์ส่วนตัว',
+        ],
+      },
+      {
+        id: 'C2', category: 'conduct', catLabel: '7 วิถีดำรงตน • ข้อ 2',
+        rhyme: 'ให้บริการประชาอย่างเต็มใจ',
+        fullTitle: 'ปฏิบัติต่อประชาชนด้วยความเต็มใจ ให้บริการด้วยความรวดเร็ว เสมอภาค ถูกต้อง โปร่งใส ปราศจากอคติ และเคารพศักดิ์ศรีความเป็นมนุษย์',
+        dos: [
+          'ปฏิบัติหน้าที่ด้วยความเสมอภาค เป็นธรรม ปราศจากอคติ และไม่เลือกปฏิบัติ',
+          'รับฟังความคิดเห็น พร้อมชี้แจงและอธิบายเหตุผลให้แก่ประชาชนและผู้เกี่ยวข้องทราบ',
+        ],
+        donts: [
+          'เลือกปฏิบัติโดยอาศัยเหตุแห่งความแตกต่างในเรื่องฐานะทางสังคม การศึกษา และเพศสภาพของผู้มาติดต่อ',
+        ],
+      },
+      {
+        id: 'C3', category: 'conduct', catLabel: '7 วิถีดำรงตน • ข้อ 3',
+        rhyme: 'ทรัพย์สินรัฐต้องใช้งานอย่างคุ้มค่า',
+        fullTitle: 'ดูแลรักษาและใช้ทรัพย์สินของทางราชการอย่างประหยัด คุ้มค่า โดยระมัดระวังมิให้เสียหายหรือสิ้นเปลืองโดยไม่จำเป็น',
+        dos: [
+          'ใช้ทรัพยากรของทางราชการอย่างประหยัด คุ้มค่า และไม่นำไปใช้เพื่อประโยชน์ส่วนตัว',
+        ],
+        donts: [
+          'ใช้ทรัพยากรของทางราชการโดยไม่คำนึงถึงความประหยัด',
+        ],
+      },
+      {
+        id: 'C4', category: 'conduct', catLabel: '7 วิถีดำรงตน • ข้อ 4',
+        rhyme: 'ต้องมีใจยกย่องให้เกียรติคน',
+        fullTitle: 'ยกย่องให้เกียรติผู้บังคับบัญชา ผู้ใต้บังคับบัญชา ผู้ร่วมงาน ผู้รับตรวจ และผู้อื่น',
+        dos: [
+          'ให้ความเคารพผู้บังคับบัญชา ให้เกียรติเพื่อนร่วมงานและผู้อื่น',
+          'ใช้กิริยา วาจา และท่าทางที่สุภาพ อ่อนน้อม และรับฟังความคิดเห็นจากผู้อื่น',
+        ],
+        donts: [
+          'แสดงพฤติกรรมที่ไม่เหมาะสมต่อผู้บังคับบัญชา เพื่อนร่วมงาน และผู้อื่น',
+        ],
+      },
+      {
+        id: 'C5', category: 'conduct', catLabel: '7 วิถีดำรงตน • ข้อ 5',
+        rhyme: 'ไม่เอาเปรียบและแอบอ้างผลงานใคร',
+        fullTitle: 'ไม่นำผลงานของผู้อื่นมาเป็นของตน และไม่เอาเปรียบผู้ร่วมงานทั้งทางตรงและทางอ้อม',
+        dos: [
+          'ไม่นำผลงานของผู้อื่นมาเป็นของตน',
+          'ไม่เอาเปรียบผู้ร่วมงานทั้งทางตรงและทางอ้อม',
+        ],
+        donts: [
+          'นำผลงานของผู้อื่นมาเป็นของตน',
+          'เอาเปรียบผู้ร่วมงานทั้งทางตรงและทางอ้อม',
+        ],
+      },
+      {
+        id: 'C6', category: 'conduct', catLabel: '7 วิถีดำรงตน • ข้อ 6',
+        rhyme: 'ไม่คบคนผิดกฎหมายไร้จรรยา',
+        fullTitle: 'ไม่คบหาสมาคมหรือสนับสนุนผู้ประพฤติในทางเสื่อมเสีย อันอาจกระทบกระเทือนต่อความเชื่อถือศรัทธาของประชาชนในการปฏิบัติหน้าที่ของตน',
+        dos: [
+          'ไม่คบหาสมาคมหรือสนับสนุนผู้ประพฤติในทางเสื่อมเสีย',
+        ],
+        donts: [
+          'คบหาสมาคมหรือสนับสนุนผู้ประพฤติในทางเสื่อมเสีย',
+        ],
+      },
+      {
+        id: 'C7', category: 'conduct', catLabel: '7 วิถีดำรงตน • ข้อ 7',
+        rhyme: 'ไม่ละเมิดหรือคุกคามในทางเพศ จนเป็นเหตุให้มีผู้เสียหาย',
+        fullTitle: 'ไม่กระทำการอันมีลักษณะเป็นการล่วงละเมิดหรือคุกคามทางเพศ จนเป็นเหตุให้ผู้ถูกกระทำได้รับความเดือดร้อนเสียหายหรือกระทบต่อการปฏิบัติหน้าที่ และไม่นำความสัมพันธ์ทางเพศมาครอบงำการใช้ดุลพินิจ',
+        dos: [
+          'ไม่ยอมรับ ไม่ยินยอม ไม่กระทำการอันมีลักษณะเป็นการล่วงละเมิดหรือคุกคามทางเพศ',
+        ],
+        donts: [
+          'กระทำการอันมีลักษณะเป็นการล่วงละเมิดหรือคุกคามทางเพศ หรือเบียดเบียนทางเพศ',
+          'แสดงกิริยาวาจาที่ก่อให้เกิดความเดือดร้อนรำคาญทางเพศ เช่น การแซว แทะโลม พูดจาส่อเสียด หรือวิพากษ์วิจารณ์รูปร่างหน้าตา',
+        ],
+      },
+    ];
+
+    /* =====================================================================
+       5. ARCADE GAME POOL (15 QUESTIONS -> RANDOM 10 PER ROUND)
+       ===================================================================== */
+    const ARCADE_POOL = [
+      { text: 'วางตัวเป็นกลางทางการเมือง และเคารพความแตกต่างด้านศาสนาของเพื่อนร่วมงาน', isDo: true, cat: '4 อุดมการณ์', ref: 'อุดมการณ์ ข้อ 1: ยึดมั่นสถาบันและวางตัวเป็นกลางทางการเมือง' },
+      { text: 'ถ่ายทอดองค์ความรู้และประสบการณ์การทำงานให้เพื่อนร่วมงานเพื่อประโยชน์สูงสุดขององค์กร', isDo: true, cat: '4 อุดมการณ์', ref: 'อุดมการณ์ ข้อ 2: ยึดถือประโยชน์ส่วนรวมเหนือประโยชน์ส่วนตน' },
+      { text: 'ใช้เครื่องพิมพ์และกระดาษของสำนักงานพิมพ์เอกสารขายของออนไลน์ส่วนตัว', isDo: false, cat: '4 อุดมการณ์', ref: 'อุดมการณ์ ข้อ 3: ห้ามใช้เวลาและทรัพยากรของราชการแสวงหาผลประโยชน์ส่วนตัว' },
+      { text: 'รับบัตรกำนัลห้างสรรพสินค้าจากผู้บริหารหน่วยรับตรวจเป็นของขวัญปีใหม่', isDo: false, cat: '4 อุดมการณ์', ref: 'อุดมการณ์ ข้อ 4: ต้องไม่รับของขวัญในรูปแบบเงินสดหรือเทียบเท่า' },
+      { text: 'กล้าทักท้วงด้วยเหตุผลเมื่อพบว่าการดำเนินงานไม่ถูกต้องตามหลักเกณฑ์มาตรฐาน', isDo: true, cat: '8 การปฏิบัติหน้าที่', ref: 'การปฏิบัติหน้าที่ ข้อ 3: กล้าหาญในการแสดงความคิดเห็นหรือทักท้วงเมื่อเห็นสิ่งไม่ถูกต้อง' },
+      { text: 'นำผลตรวจที่ยังตรวจสอบไม่แล้วเสร็จไปโพสต์เล่าในกลุ่มแชทเพื่อนสมัยเรียน', isDo: false, cat: '8 การปฏิบัติหน้าที่', ref: 'การปฏิบัติหน้าที่ ข้อ 7: ห้ามนำข้อมูลการตรวจสอบที่ยังไม่แล้วเสร็จไปเผยแพร่' },
+      { text: 'แจ้งผู้บังคับบัญชาทราบทันทีเมื่อพบว่ามีญาติสนิททำงานอยู่ในหน่วยรับตรวจที่ได้รับมอบหมาย', isDo: true, cat: '8 การปฏิบัติหน้าที่', ref: 'การปฏิบัติหน้าที่ ข้อ 5: แจ้งผู้บังคับบัญชาทุกกรณีหากมีส่วนได้ส่วนเสีย' },
+      { text: 'ให้บริการข้อมูลข่าวสารแก่ประชาชนที่อยู่ในความรับผิดชอบอย่างครบถ้วน ถูกต้อง ไม่บิดเบือน', isDo: true, cat: '8 การปฏิบัติหน้าที่', ref: 'การปฏิบัติหน้าที่ ข้อ 6: ให้ข้อมูลข่าวสารตามข้อเท็จจริงแก่ประชาชนอย่างเป็นธรรม' },
+      { text: 'แอบเก็บของฝากราคาแพงจากหน่วยรับตรวจไว้ใช้เองโดยไม่แจ้งใคร', isDo: false, cat: '8 การปฏิบัติหน้าที่', ref: 'การปฏิบัติหน้าที่ ข้อ 4: ห้ามแอบรับของขวัญของกำนัลจากการปฏิบัติหน้าที่' },
+      { text: 'ตั้งอคติกับหน่วยรับตรวจเพราะเคยมีเรื่องไม่ลงรอยกันมาก่อน', isDo: false, cat: '8 การปฏิบัติหน้าที่', ref: 'การปฏิบัติหน้าที่ ข้อ 8: ต้องปฏิบัติหน้าที่อย่างอิสระ ปราศจากอคติ' },
+      { text: 'ปิดไฟและเครื่องปรับอากาศทุกครั้งหลังใช้งานเพื่อความประหยัดและคุ้มค่า', isDo: true, cat: '7 วิถีดำรงตน', ref: 'วิถีดำรงตน ข้อ 3: ใช้ทรัพยากรของทางราชการอย่างประหยัดและคุ้มค่า' },
+      { text: 'แอบนำสไลด์และผลงานวิเคราะห์ของน้องในทีมไปใส่ชื่อตนเองเสนอหัวหน้า', isDo: false, cat: '7 วิถีดำรงตน', ref: 'วิถีดำรงตน ข้อ 5: ห้ามนำผลงานของผู้อื่นมาเป็นของตน' },
+      { text: 'แซวรูปร่างหน้าตาเพื่อนร่วมงานบ่อย ๆ แม้เห็นว่าอีกฝ่ายมีสีหน้าอึดอัด', isDo: false, cat: '7 วิถีดำรงตน', ref: 'วิถีดำรงตน ข้อ 7: การแซว/วิพากษ์วิจารณ์รูปร่างหน้าตาจนเกิดความเดือดร้อนรำคาญถือเป็นการคุกคามทางเพศ' },
+      { text: 'รับฟังความคิดเห็นและชี้แจงเหตุผลให้ประชาชนผู้มาติดต่อด้วยกิริยาวาจาสุภาพ', isDo: true, cat: '7 วิถีดำรงตน', ref: 'วิถีดำรงตน ข้อ 2 & 4: ให้บริการอย่างเต็มใจ สุภาพ และให้เกียรติผู้อื่น' },
+      { text: 'เลือกปฏิบัติต่อผู้มาติดต่อโดยดูจากฐานะทางสังคมหรือการศึกษา', isDo: false, cat: '7 วิถีดำรงตน', ref: 'วิถีดำรงตน ข้อ 2: ห้ามเลือกปฏิบัติโดยอาศัยความแตกต่างด้านฐานะ การศึกษา หรือเพศสภาพ' },
+    ];
+
+    /* =====================================================================
+       6. SCENARIO MISSIONS (5 REALISTIC SAO CASES)
+       ===================================================================== */
+    const MISSIONS_DATA = [
+      {
+        id: 'M1',
+        title: 'เคสที่ 1: กระเช้าและบัตรกำนัลจากหน่วยรับตรวจ',
+        tag: 'อุดมการณ์ ข้อ 4 & ปฏิบัติหน้าที่ ข้อ 4',
+        scenario: 'ช่วงเทศกาลปีใหม่ ตัวแทนจากหน่วยรับตรวจนำกระเช้าของขวัญพร้อมซองบัตรกำนัลมูลค่า 3,000 บาท มามอบให้คุณที่โต๊ะทำงานโดยบอกว่า “เป็นสินน้ำใจเล็ก ๆ น้อย ๆ ที่ช่วยแนะนำงานครับ” คุณจะตัดสินใจอย่างไร?',
+        options: [
+          {
+            label: 'ก. รับเฉพาะกระเช้าไว้กินกับทีม แต่คืนบัตรกำนัลไป จะได้ไม่เสียน้ำใจ',
+            correct: false,
+            feedback: 'ยังไม่ถูกต้องครับ ตามนโยบาย No Gift Policy และมาตรฐานจริยธรรม สตง. เราไม่ควรรับของขวัญของกำนัลจากการปฏิบัติหน้าที่ทั้งทางตรงและทางอ้อม เพื่อป้องกันผลกระทบต่อความเป็นอิสระในการตรวจสอบ',
+          },
+          {
+            label: 'ข. ปฏิเสธอย่างสุภาพทั้งกระเช้าและบัตรกำนัล พร้อมชี้แจงนโยบายงดรับของขวัญของ สตง.',
+            correct: true,
+            feedback: 'ยอดเยี่ยมมาก! การปฏิเสธอย่างสุภาพและชี้แจงนโยบาย No Gift Policy ช่วยรักษาเกียรติศักดิ์ศรีและความเป็นกลางของ สตง. ได้อย่างสมบูรณ์ (อุดมการณ์ ข้อ 4 & ปฏิบัติหน้าที่ ข้อ 4)',
+          },
+          {
+            label: 'ค. รับไว้เงียบ ๆ แล้วค่อยนำไปบริจาคทีหลังเพื่อไม่ให้ผู้ให้เสียหน้า',
+            correct: false,
+            feedback: 'การรับไว้ก่อนอาจก่อให้เกิดความเข้าใจผิดหรือข้อครหาว่ามีการรับผลประโยชน์จากการปฏิบัติหน้าที่ได้ครับ ควรปฏิเสธอย่างสุภาพตั้งแต่ต้น',
+          },
+        ],
+      },
+      {
+        id: 'M2',
+        title: 'เคสที่ 2: ญาติสนิทอยู่ในหน่วยรับตรวจ',
+        tag: 'ปฏิบัติหน้าที่ ข้อ 5 (Conflict of Interest)',
+        scenario: 'คุณได้รับคำสั่งให้เป็นหนึ่งในทีมลงพื้นที่ตรวจสอบโครงการจัดซื้อจัดจ้างของหน่วยงานแห่งหนึ่ง แต่เมื่อดูรายชื่อผู้รับผิดชอบโครงการ พบว่าเป็น “พี่เขย” ของคุณเอง คุณควรทำอย่างไร?',
+        options: [
+          {
+            label: 'ก. ทำหน้าที่ต่อไปตามปกติ โดยตั้งใจว่าจะตรวจอย่างเป็นกลางไม่เข้าข้างญาติ',
+            correct: false,
+            feedback: 'แม้คุณจะตั้งใจเป็นกลาง แต่ในมุมมองของสาธารณชนถือเป็นความขัดแย้งทางผลประโยชน์ (Conflict of Interest) ซึ่งอาจกระทบต่อความเชื่อมั่นในผลการตรวจสอบครับ',
+          },
+          {
+            label: 'ข. แจ้งผู้บังคับบัญชาทราบทันทีถึงความสัมพันธ์ดังกล่าว เพื่อขอถอนตัวหรือให้พิจารณาปรับมอบหมายงาน',
+            correct: true,
+            feedback: 'ถูกต้อง 100%! การเปิดเผยส่วนได้ส่วนเสียและแจ้งผู้บังคับบัญชาทันที คือหัวใจของจริยธรรมในการปฏิบัติหน้าที่ ข้อ 5 เพื่อความโปร่งใสและตรวจสอบได้',
+          },
+          {
+            label: 'ค. โทรไปเตือนพี่เขยล่วงหน้าให้รีบเตรียมเอกสารให้เรียบร้อยก่อนทีมจะลงตรวจ',
+            correct: false,
+            feedback: 'ไม่ควรทำอย่างยิ่งครับ การแจ้งข้อมูลล่วงหน้าเป็นการเอื้อประโยชน์แก่พวกพ้องและขัดต่อมาตรฐานจริยธรรมอย่างร้ายแรง',
+          },
+        ],
+      },
+      {
+        id: 'M3',
+        title: 'เคสที่ 3: เพื่อนสนิทขอดูข้อมูลผลตรวจที่ยังไม่เสร็จ',
+        tag: 'ปฏิบัติหน้าที่ ข้อ 7 (รักษาความลับราชการ)',
+        scenario: 'เพื่อนสนิทที่เป็นนักข่าวทักแชทมาถามคุณว่า “ได้ยินว่าทีมเธอกำลังตรวจโครงการใหญ่ที่กำลังเป็นข่าว มีข้อมูลเบื้องต้นไหม ขอรู้คร่าว ๆ หน่อย สัญญาว่าจะไม่เอ่ยชื่อเธอ” คุณจะตอบอย่างไร?',
+        options: [
+          {
+            label: 'ก. เล่าให้ฟังคร่าว ๆ แบบไม่ส่งไฟล์เอกสาร เพราะเป็นเพื่อนสนิทไว้ใจได้',
+            correct: false,
+            feedback: 'ไม่ได้ครับ! แม้เป็นการเล่าปากเปล่า ข้อมูลการตรวจสอบที่ยังไม่แล้วเสร็จถือเป็นความลับราชการ ห้ามนำไปเปิดเผยเด็ดขาด',
+          },
+          {
+            label: 'ข. ปฏิเสธอย่างสุภาพ และแจ้งว่าข้อมูลอยู่ระหว่างการตรวจสอบ ไม่สามารถเปิดเผยได้ ต้องรอการแถลงอย่างเป็นทางการ',
+            correct: true,
+            feedback: 'ยอดเยี่ยมมาก! คุณรักษาความลับของทางราชการตามกฎหมายและระเบียบแบบแผนได้อย่างเคร่งครัด (ปฏิบัติหน้าที่ ข้อ 7)',
+          },
+          {
+            label: 'ค. ส่งเอกสารร่างรายงานให้ดูเฉพาะหน้าสรุปเพื่อไม่ให้เสียความสัมพันธ์',
+            correct: false,
+            feedback: 'ผิดจริยธรรมอย่างชัดเจนครับ การส่งร่างรายงานที่ยังไม่แล้วเสร็จอาจสร้างความเสียหายต่อกระบวนการตรวจสอบและองค์กร',
+          },
+        ],
+      },
+      {
+        id: 'M4',
+        title: 'เคสที่ 4: คำแซวในออฟฟิศที่ทำให้น้องใหม่อึดอัด',
+        tag: 'วิถีดำรงตน ข้อ 7 (ไม่คุกคามทางเพศ)',
+        scenario: 'ในวงกินข้าวกลางวัน รุ่นพี่คนหนึ่งชอบแซวรูปร่างและการแต่งตัวของน้องใหม่อยู่บ่อย ๆ พร้อมหัวเราะว่า “แซวเล่นขำ ๆ อย่าคิดมาก” แต่คุณสังเกตเห็นน้องใหม่มีสีหน้าอึดอัดและไม่สบายใจ คุณมองเรื่องนี้อย่างไร?',
+        options: [
+          {
+            label: 'ก. เป็นเรื่องปกติในที่ทำงานเพื่อสร้างบรรยากาศเป็นกันเอง ไม่ผิดจริยธรรม',
+            correct: false,
+            feedback: 'ไม่ถูกต้องครับ แม้ผู้พูดจะอ้างว่าแซวเล่น แต่หากก่อให้เกิดความเดือดร้อนรำคาญหรืออึดอัดใจ ถือเป็นพฤติกรรมคุกคามทางเพศตามมาตรฐานจริยธรรม สตง.',
+          },
+          {
+            label: 'ข. พฤติกรรมดังกล่าวไม่เหมาะสมและเข้าข่ายคุกคามทางเพศ ควรช่วยเปลี่ยนเรื่องและเตือนรุ่นพี่อย่างสุภาพให้เคารพขอบเขตผู้อื่น',
+            correct: true,
+            feedback: 'ถูกต้องครับ! การวิพากษ์วิจารณ์รูปร่างหน้าตาหรือแซวจนอีกฝ่ายเดือดร้อนรำคาญเป็นข้อไม่ควรทำตามวิถีดำรงตน ข้อ 7 การช่วยกันสร้างพื้นที่ทำงานที่ปลอดภัยและให้เกียรติกันเป็นเรื่องสำคัญมาก',
+          },
+          {
+            label: 'ค. หัวเราะตามไปด้วยเพื่อไม่ให้บรรยากาศบนโต๊ะอาหารกร่อย',
+            correct: false,
+            feedback: 'การหัวเราะสนับสนุนอาจทำให้น้องใหม่รู้สึกโดดเดี่ยวและทำให้พฤติกรรมไม่เหมาะสมเกิดขึ้นซ้ำอีกครับ',
+          },
+        ],
+      },
+      {
+        id: 'M5',
+        title: 'เคสที่ 5: รับงานฟรีแลนซ์ในเวลาราชการ',
+        tag: 'วิถีดำรงตน ข้อ 1 & 3',
+        scenario: 'ช่วงบ่ายวันพุธงานเอกสารของคุณเสร็จไวกว่ากำหนด คุณจึงคิดว่าจะใช้คอมพิวเตอร์ของสำนักงานนั่งออกแบบงานฟรีแลนซ์ส่วนตัวที่รับจ้างไว้จนถึงเวลาเลิกงาน คุณควรทำอย่างไร?',
+        options: [
+          {
+            label: 'ก. ทำได้เลย เพราะงานหลักของวันนี้เสร็จหมดแล้ว ไม่ได้ทำให้ใครเดือดร้อน',
+            correct: false,
+            feedback: 'ไม่ควรทำครับ เพราะยังอยู่ในเวลาราชการและเป็นการใช้ทรัพย์สินของทางราชการเพื่อประโยชน์ส่วนตัว',
+          },
+          {
+            label: 'ข. ไม่ทำในเวลาราชการและไม่ใช้คอมพิวเตอร์สำนักงาน แต่ใช้เวลาที่เหลือทบทวนงาน พัฒนาตนเอง หรือช่วยงานเพื่อนร่วมทีม',
+            correct: true,
+            feedback: 'สุดยอดครับ! ตรงตามวิถีดำรงตน ข้อ 1 (อุทิศเวลาแก่ทางราชการ) และ ข้อ 3 (ไม่นำทรัพย์สินของทางราชการไปใช้เพื่อประโยชน์ส่วนตัว)',
+          },
+          {
+            label: 'ค. ใช้โน้ตบุ๊กส่วนตัวมานั่งทำที่โต๊ะทำงานในเวลาราชการแทน จะได้ไม่ใช้เครื่องหลวง',
+            correct: false,
+            feedback: 'แม้ไม่ใช้เครื่องหลวง แต่การทำธุรกิจส่วนตัวในเวลาราชการยังถือเป็นการเบียดบังเวลาราชการครับ ควรรอทำหลังเลิกงาน',
+          },
+        ],
+      },
+    ];
+
+    /* =====================================================================
+       7. APPLICATION STATE & PERSISTENCE
+       ===================================================================== */
+    const STORAGE_KEY = 'sao_ethics_quest_state_v2';
+
+    let state = {
+      exp: 0,
+      learnedIds: [],
+      arcadeBest: 0,
+      arcadeCompleted: false,
+      completedMissions: [],
+      participantName: '',
+      participantDept: '',
+      participantPos: '',
+      participantLevel: '',
+      hasSubmitted: false,
+    };
+
+    let currentDeckFilter = 'all';
+    let currentModalEthicsId = null;
+    let activeMissionIdx = 0;
+    let activeDashboardTab = 'form';
+
+    // Arcade session variables
+    let arcadeQueue = [];
+    let arcadeIndex = 0;
+    let arcadeScore = 0;
+    let arcadeStreak = 0;
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          state = { ...state, ...parsed };
+        }
+      } catch (_) {}
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (_) {}
+    }
+
+    function getLevelInfo(exp) {
+      if (exp >= 350) return { lvl: 5, rank: 'ปรมาจารย์จริยธรรม สตง.', nextExp: 350, pct: 100 };
+      if (exp >= 250) return { lvl: 4, rank: 'ผู้พิทักษ์ความโปร่งใส', nextExp: 350, pct: Math.min(100, Math.round(((exp - 250) / 100) * 100)) };
+      if (exp >= 150) return { lvl: 3, rank: 'นักตรวจเงินแผ่นดินมืออาชีพ', nextExp: 250, pct: Math.min(100, Math.round(((exp - 150) / 100) * 100)) };
+      if (exp >= 60)  return { lvl: 2, rank: 'ผู้ใฝ่รู้มาตรฐาน 4-8-7', nextExp: 150, pct: Math.min(100, Math.round(((exp - 60) / 90) * 100)) };
+      return { lvl: 1, rank: 'ผู้เริ่มต้นเส้นทางจริยธรรม', nextExp: 60, pct: Math.min(100, Math.round((exp / 60) * 100)) };
+    }
+
+    function addExp(amount) {
+      const prevLvl = getLevelInfo(state.exp).lvl;
+      state.exp += amount;
+      const nextInfo = getLevelInfo(state.exp);
+      saveState();
+      updateHUD();
+      if (nextInfo.lvl > prevLvl) {
+        SoundFX.levelUp();
+        showToast(`🎊 LEVEL UP! เลื่อนเป็น LVL ${nextInfo.lvl} (${nextInfo.rank})`, 'bg-saoGold text-ink');
+        showBuddyMessage('น้องตรวจ', `ยินดีด้วยครับ! เลื่อนขั้นเป็น LVL ${nextInfo.lvl} “${nextInfo.rank}” แล้ว!`, 'boyCheer');
+      }
+    }
+
+    function updateHUD() {
+      const { lvl, rank, pct } = getLevelInfo(state.exp);
+      const setTxt = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+
+      setTxt('hud-lvl', `LVL ${lvl}`);
+      setTxt('hud-exp-text', `${state.exp} EXP`);
+      setTxt('hud-exp-mobile', `${state.exp} EXP`);
+      setTxt('hud-progress-text', `${state.learnedIds.length}/19`);
+      const bar = document.getElementById('hud-exp-bar');
+      if (bar) bar.style.width = `${pct}%`;
+
+      setTxt('nav-deck-badge', `${state.learnedIds.length}/19`);
+      setTxt('nav-mission-badge', `${state.completedMissions.length}/5`);
+
+      // Home stats
+      setTxt('home-rank-pill', `ยศปัจจุบัน: ${rank}`);
+      setTxt('stat-learned', `${state.learnedIds.length} / 19`);
+      setTxt('stat-arcade', `${state.arcadeBest} / 10`);
+      setTxt('stat-missions', `${state.completedMissions.length} / 5`);
+      setTxt('stat-exp', `${state.exp} EXP`);
+      setTxt('stat-lvl', `Level ${lvl}`);
+    }
+
+    /* =====================================================================
+       8. VIEW SWITCHING & TOASTS
+       ===================================================================== */
+    function switchView(viewName) {
+      SoundFX.click();
+      ['home', 'deck', 'arcade', 'missions', 'dashboard'].forEach((v) => {
+        const sec = document.getElementById(`view-${v}`);
+        const tab = document.getElementById(`nav-${v}`);
+        if (sec) sec.classList.toggle('hidden', v !== viewName);
+        if (tab) tab.classList.toggle('active', v === viewName);
+      });
+
+      if (viewName === 'deck') renderDeck();
+      if (viewName === 'missions') renderMissionsView();
+      if (viewName === 'dashboard') {
+        renderFormChecklist();
+        if (activeDashboardTab === 'board') {
+          refreshDashboardData();
+        }
+      }
+
+      // Update floating pixel buddy sprite subtly by view
+      const buddyEl = document.getElementById('buddy-sprite');
+      if (buddyEl) {
+        const viewSprites = {
+          home: 'boyMascot',
+          deck: 'girlMascot',
+          arcade: 'boyCheer',
+          missions: 'girlCheer',
+          dashboard: 'boyCheer',
+        };
+        buddyEl.innerHTML = renderPixelSVG(viewSprites[viewName] || 'boyMascot', 1.45);
+      }
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function jumpToDeck(cat) {
+      currentDeckFilter = cat;
+      switchView('deck');
+      setDeckFilter(cat);
+    }
+
+    function showToast(message, colorClasses = 'bg-white text-ink') {
+      const container = document.getElementById('toast-container');
+      if (!container) return;
+      const toast = document.createElement('div');
+      toast.className = `${colorClasses} border-2 border-ink rounded-xl px-4 py-2.5 text-xs sm:text-sm font-bold shadow-[3px_3px_0px_#1E293B] animate-pop pointer-events-auto`;
+      toast.textContent = message;
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(6px)';
+        toast.style.transition = 'all 0.25s ease';
+        setTimeout(() => toast.remove(), 260);
+      }, 3200);
+    }
+
+    /* =====================================================================
+       9. ETHICS DECK (19 CARDS + SEARCH + FILTER + MODAL)
+       ===================================================================== */
+    function setDeckFilter(cat) {
+      currentDeckFilter = cat;
+      SoundFX.click();
+
+      const styles = {
+        all: 'bg-saoRed text-white',
+        ideal: 'bg-idealAmber text-white',
+        duty: 'bg-dutyBlue text-white',
+        conduct: 'bg-conductTeal text-white',
+      };
+      const defaults = {
+        all: 'bg-white text-ink',
+        ideal: 'bg-white text-idealAmber',
+        duty: 'bg-white text-dutyBlue',
+        conduct: 'bg-white text-conductTeal',
+      };
+
+      ['all', 'ideal', 'duty', 'conduct'].forEach((c) => {
+        const btn = document.getElementById(`filter-${c}`);
+        if (!btn) return;
+        btn.className = `filter-pill pixel-btn px-3.5 py-1.5 text-xs sm:text-sm font-bold ${c === cat ? styles[c] : defaults[c]}`;
+      });
+
+      const guideSprite = document.getElementById('deck-guide-sprite');
+      const guideText = document.getElementById('deck-guide-text');
+      const guideMap = {
+        all: { sprite: 'girlMascot', text: 'กดเปิดอ่านให้ครบทั้ง 19 ข้อเพื่อรับโบนัส +10 EXP ต่อข้อ และเตรียมพร้อมลุยเกม ใช่ หรือ ไม่? ได้เลยค่ะ!' },
+        ideal: { sprite: 'girlCheer', text: 'หมวด 4 อุดมการณ์: ยึดมั่นสถาบันหลัก เห็นแก่ประโยชน์ชาติ ซื่อสัตย์ และไม่เรียกรับสินบนค่ะ!' },
+        duty: { sprite: 'boyMascot', text: 'หมวด 8 การปฏิบัติหน้าที่: ยึดมาตรฐาน No Gift Policy แยกผลประโยชน์ทับซ้อน และรักษาความลับราชการครับ!' },
+        conduct: { sprite: 'girlMascot', text: 'หมวด 7 วิถีดำรงตน: อุทิศเวลา ใช้ทรัพย์สินรัฐคุ้มค่า ให้เกียรติผู้อื่น และไม่คุกคามทางเพศค่ะ!' },
+      };
+      const g = guideMap[cat] || guideMap.all;
+      if (guideSprite) guideSprite.innerHTML = renderPixelSVG(g.sprite, 1.65);
+      if (guideText) guideText.textContent = g.text;
+
+      renderDeck();
+    }
+
+    function renderDeck() {
+      const grid = document.getElementById('deck-grid');
+      if (!grid) return;
+      const query = (document.getElementById('deck-search')?.value || '').trim().toLowerCase();
+
+      const filtered = ETHICS_DATA.filter((item) => {
+        if (currentDeckFilter !== 'all' && item.category !== currentDeckFilter) return false;
+        if (!query) return true;
+        const haystack = [item.rhyme, item.fullTitle, ...item.dos, ...item.donts].join(' ').toLowerCase();
+        return haystack.includes(query);
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full pixel-card p-8 text-center text-slate-500 font-bold">
+            ไม่พบข้อจริยธรรมที่ตรงกับคำค้นหา “${query}”
+          </div>
+        `;
+        return;
+      }
+
+      const catBadgeColors = {
+        ideal: 'bg-amber-100 text-idealAmber',
+        duty: 'bg-blue-100 text-dutyBlue',
+        conduct: 'bg-teal-100 text-conductTeal',
+      };
+
+      grid.innerHTML = filtered.map((item) => {
+        const isLearned = state.learnedIds.includes(item.id);
+        return `
+          <button
+            onclick="openEthicsModal('${item.id}')"
+            class="pixel-card p-4 sm:p-5 text-left flex flex-col justify-between gap-3 hover:-translate-y-1 transition-transform relative ${isLearned ? 'bg-emerald-50/40' : 'bg-white'}"
+          >
+            <div class="space-y-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-extrabold border border-ink ${catBadgeColors[item.category]}">
+                  ${item.catLabel}
+                </span>
+                ${isLearned
+                  ? '<span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-dosGreen text-white border border-ink">✔ อ่านแล้ว</span>'
+                  : '<span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-amber-100 text-ink border border-ink">+10 EXP</span>'}
+              </div>
+              <h3 class="text-base sm:text-lg font-extrabold text-saoRed leading-snug">
+                “${item.rhyme}”
+              </h3>
+              <p class="text-xs text-slate-600 font-body line-clamp-2">
+                ${item.fullTitle}
+              </p>
+            </div>
+            <div class="flex items-center justify-between pt-2 border-t border-dashed border-slate-200 text-xs font-bold">
+              <span class="text-dosGreen">✔ Dos (${item.dos.length})</span>
+              <span class="text-dontRed">✖ Don'ts (${item.donts.length})</span>
+              <span class="text-ink">เปิดอ่าน →</span>
+            </div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function openEthicsModal(id) {
+      const item = ETHICS_DATA.find((x) => x.id === id);
+      if (!item) return;
+      currentModalEthicsId = id;
+      SoundFX.openCard();
+
+      const catBadgeColors = {
+        ideal: 'bg-amber-100 text-idealAmber',
+        duty: 'bg-blue-100 text-dutyBlue',
+        conduct: 'bg-teal-100 text-conductTeal',
+      };
+
+      const badge = document.getElementById('modal-badge');
+      badge.className = `inline-block px-3 py-1 rounded-full text-xs font-extrabold border-2 border-ink mb-1.5 ${catBadgeColors[item.category]}`;
+      badge.textContent = item.catLabel;
+
+      document.getElementById('modal-rhyme').textContent = `“${item.rhyme}”`;
+      document.getElementById('modal-full-title').textContent = item.fullTitle;
+      document.getElementById('modal-dos-list').innerHTML = item.dos.map((d) => `<li>${d}</li>`).join('');
+      document.getElementById('modal-donts-list').innerHTML = item.donts.map((d) => `<li>${d}</li>`).join('');
+
+      const isLearned = state.learnedIds.includes(id);
+      const statusEl = document.getElementById('modal-learned-status');
+      const claimBtn = document.getElementById('modal-claim-btn');
+
+      if (isLearned) {
+        statusEl.textContent = '✅ คุณได้อ่านและรับ EXP จากข้อนี้แล้ว';
+        claimBtn.textContent = 'ปิดหน้าต่าง';
+        claimBtn.className = 'w-full sm:w-auto pixel-btn bg-white text-ink px-5 py-2.5 text-sm font-extrabold';
+      } else {
+        statusEl.textContent = '📌 กดยืนยันหลังอ่านจบเพื่อสะสมความคืบหน้าและรับ +10 EXP';
+        claimBtn.textContent = '✨ อ่านเข้าใจแล้ว! รับ +10 EXP';
+        claimBtn.className = 'w-full sm:w-auto pixel-btn bg-saoGold text-ink px-5 py-2.5 text-sm font-extrabold';
+      }
+
+      const scrollBody = document.getElementById('modal-scroll-body');
+      if (scrollBody) scrollBody.scrollTop = 0;
+
+      document.getElementById('ethics-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeEthicsModal() {
+      document.getElementById('ethics-modal').classList.add('hidden');
+      document.body.style.overflow = '';
+      currentModalEthicsId = null;
+    }
+
+    function claimEthicsCard() {
+      if (!currentModalEthicsId) return;
+      if (!state.learnedIds.includes(currentModalEthicsId)) {
+        state.learnedIds.push(currentModalEthicsId);
+        SoundFX.exp();
+        addExp(10);
+        showToast(`✨ ยอดเยี่ยม! รับ +10 EXP (${state.learnedIds.length}/19 ข้อ)`, 'bg-emerald-100 text-ink');
+        renderDeck();
+      } else {
+        SoundFX.click();
+      }
+      closeEthicsModal();
+    }
+
+    /* =====================================================================
+       10. ARCADE GAME (DOS VS DON'TS)
+       ===================================================================== */
+    function startArcadeGame() {
+      SoundFX.openCard();
+      arcadeQueue = [...ARCADE_POOL].sort(() => Math.random() - 0.5).slice(0, 10);
+      arcadeIndex = 0;
+      arcadeScore = 0;
+      arcadeStreak = 0;
+
+      document.getElementById('arcade-start').classList.add('hidden');
+      document.getElementById('arcade-result').classList.add('hidden');
+      document.getElementById('arcade-play').classList.remove('hidden');
+
+      renderArcadeQuestion();
+    }
+
+    function renderArcadeQuestion() {
+      const q = arcadeQueue[arcadeIndex];
+      document.getElementById('arcade-q-counter').textContent = `ข้อ ${arcadeIndex + 1} / ${arcadeQueue.length}`;
+      document.getElementById('arcade-streak-badge').textContent = `🔥 ${arcadeStreak}`;
+      document.getElementById('arcade-cat-tag').textContent = q.cat;
+      document.getElementById('arcade-question-text').textContent = q.text;
+      document.getElementById('arcade-mascot-sprite').innerHTML = renderPixelSVG('boyMascot', 1.65);
+      document.getElementById('arcade-mascot-dialogue').textContent = 'ลองพิจารณาดูนะครับ พฤติกรรมนี้ “ควรทำ” หรือ “ไม่ควรทำ”?';
+
+      document.getElementById('arcade-buttons').classList.remove('hidden');
+      document.getElementById('arcade-feedback').classList.add('hidden');
+    }
+
+    function answerArcade(userChoice) {
+      const q = arcadeQueue[arcadeIndex];
+      const isCorrect = userChoice === q.isDo;
+
+      document.getElementById('arcade-buttons').classList.add('hidden');
+      const fb = document.getElementById('arcade-feedback');
+      const fbTitle = document.getElementById('arcade-fb-title');
+      const fbExp = document.getElementById('arcade-fb-exp');
+      const fbRef = document.getElementById('arcade-fb-ref');
+      const mascotEl = document.getElementById('arcade-mascot-sprite');
+      const dialogueEl = document.getElementById('arcade-mascot-dialogue');
+
+      if (isCorrect) {
+        arcadeScore++;
+        arcadeStreak++;
+        SoundFX.correct();
+        addExp(15);
+        fb.className = 'border-2 border-dosGreen bg-emerald-50 rounded-2xl p-4 space-y-2 animate-pop';
+        fbTitle.textContent = '🎉 ถูกต้อง! ยอดเยี่ยมมาก';
+        fbTitle.className = 'font-extrabold text-base text-dosGreen';
+        fbExp.textContent = '+15 EXP';
+        mascotEl.innerHTML = renderPixelSVG('boyCheer', 1.65);
+        dialogueEl.textContent = arcadeStreak >= 3
+          ? `สุดยอดเลย! ตอบถูกติดกัน ${arcadeStreak} ข้อแล้วครับ! 🔥`
+          : 'เก่งมากครับ! แยกแยะข้อควรทำและไม่ควรทำได้แม่นยำมาก!';
+      } else {
+        arcadeStreak = 0;
+        SoundFX.wrong();
+        fb.className = 'border-2 border-dontRed bg-red-50 rounded-2xl p-4 space-y-2 animate-pop';
+        fbTitle.textContent = `❌ ยังไม่ถูกนะ (คำตอบคือ: ${q.isDo ? 'ควรทำ (Dos)' : 'ไม่ควรทำ (Don\'ts)'})`;
+        fbTitle.className = 'font-extrabold text-base text-dontRed';
+        fbExp.textContent = 'ลองใหม่ข้อถัดไป!';
+        mascotEl.innerHTML = renderPixelSVG('boyOops', 1.65);
+        dialogueEl.textContent = 'ไม่เป็นไรนะครับ เก็บไว้เป็นความรู้แล้วไปลุยข้อถัดไปกัน!';
+      }
+
+      document.getElementById('arcade-streak-badge').textContent = `🔥 ${arcadeStreak}`;
+      fbRef.textContent = `อ้างอิง: ${q.ref}`;
+      fb.classList.remove('hidden');
+    }
+
+    function nextArcadeQuestion() {
+      SoundFX.click();
+      arcadeIndex++;
+      if (arcadeIndex >= arcadeQueue.length) {
+        finishArcadeGame();
+      } else {
+        renderArcadeQuestion();
+      }
+    }
+
+    function finishArcadeGame() {
+      state.arcadeCompleted = true;
+      if (arcadeScore > state.arcadeBest) {
+        state.arcadeBest = arcadeScore;
+      }
+      saveState();
+      updateHUD();
+      SoundFX.levelUp();
+
+      document.getElementById('arcade-play').classList.add('hidden');
+      document.getElementById('arcade-result').classList.remove('hidden');
+      document.getElementById('arcade-final-score').textContent = `${arcadeScore} / ${arcadeQueue.length}`;
+
+      let msg = 'เยี่ยมมาก! คุณเข้าใจหลัก Dos & Don\'ts ของมาตรฐานทางจริยธรรม สตง. เป็นอย่างดี';
+      if (arcadeScore === 10) msg = 'สมบูรณ์แบบ 10/10! คุณคือต้นแบบด้านจริยธรรมของ สตง. อย่างแท้จริง 🏆';
+      else if (arcadeScore < 7) msg = 'ทำได้ดีแล้ว! ลองทบทวนคลัง 4-8-7 แล้วกลับมาแก้มืออีกรอบเพื่อเก็บคะแนนเต็มกันนะครับ';
+      document.getElementById('arcade-final-msg').textContent = msg;
+    }
+
+    /* =====================================================================
+       11. SCENARIO MISSIONS (5 WORKPLACE CASES)
+       ===================================================================== */
+    function renderMissionsView() {
+      const tabsEl = document.getElementById('mission-tabs');
+      const pillEl = document.getElementById('mission-progress-pill');
+      if (pillEl) pillEl.textContent = `ผ่านแล้ว ${state.completedMissions.length} / ${MISSIONS_DATA.length} ภารกิจ`;
+
+      if (tabsEl) {
+        tabsEl.innerHTML = MISSIONS_DATA.map((m, idx) => {
+          const passed = state.completedMissions.includes(m.id);
+          const isActive = idx === activeMissionIdx;
+          return `
+            <button
+              onclick="selectMission(${idx})"
+              class="pixel-btn px-3 py-1.5 text-xs sm:text-sm font-bold flex items-center gap-1.5 ${isActive ? 'bg-saoRed text-white' : (passed ? 'bg-emerald-50 text-dosGreen' : 'bg-white text-ink')}"
+            >
+              <span>${passed ? '✅' : '🕵️'}</span>
+              <span>เคส ${idx + 1}</span>
+            </button>
+          `;
+        }).join('');
+      }
+
+      renderActiveMission();
+    }
+
+    function selectMission(idx) {
+      SoundFX.click();
+      activeMissionIdx = idx;
+      renderMissionsView();
+    }
+
+    function renderActiveMission() {
+      const stage = document.getElementById('mission-stage');
+      if (!stage) return;
+      const m = MISSIONS_DATA[activeMissionIdx];
+      const passed = state.completedMissions.includes(m.id);
+
+      stage.innerHTML = `
+        <div class="space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-amber-100 text-idealAmber border border-ink">${m.tag}</span>
+            ${passed
+              ? '<span class="px-3 py-1 rounded-full text-xs font-extrabold bg-dosGreen text-white border border-ink">✅ ผ่านภารกิจนี้แล้ว (+30 EXP)</span>'
+              : '<span class="px-3 py-1 rounded-full text-xs font-extrabold bg-sky-100 text-dutyBlue border border-ink">รางวัล: +30 EXP</span>'}
+          </div>
+
+          <h3 class="text-lg sm:text-xl font-extrabold text-ink">${m.title}</h3>
+
+          <div class="bg-cream border-2 border-ink rounded-2xl p-4 flex flex-col sm:flex-row items-center sm:items-start gap-3.5">
+            <div id="mission-mascot-box" class="w-16 h-16 bg-white border-2 border-ink rounded-xl flex items-center justify-center shrink-0">
+              ${renderPixelSVG(passed ? 'girlCheer' : 'girlMascot', 1.75)}
+            </div>
+            <p class="text-sm sm:text-base text-slate-800 font-body leading-relaxed">${m.scenario}</p>
+          </div>
+
+          <div class="space-y-2.5">
+            ${m.options.map((opt, oIdx) => `
+              <button
+                onclick="answerMission(${activeMissionIdx}, ${oIdx})"
+                class="w-full pixel-btn bg-white hover:bg-amber-50 text-left p-3.5 sm:p-4 text-xs sm:text-sm font-bold text-ink leading-relaxed"
+              >
+                ${opt.label}
+              </button>
+            `).join('')}
+          </div>
+
+          <div id="mission-feedback-box" class="hidden border-2 border-ink rounded-2xl p-4 text-xs sm:text-sm space-y-2 animate-pop"></div>
+        </div>
+      `;
+    }
+
+    function answerMission(missionIdx, optIdx) {
+      const m = MISSIONS_DATA[missionIdx];
+      const opt = m.options[optIdx];
+      const fbBox = document.getElementById('mission-feedback-box');
+      const mascotBox = document.getElementById('mission-mascot-box');
+      if (!fbBox) return;
+
+      if (opt.correct) {
+        SoundFX.correct();
+        if (mascotBox) mascotBox.innerHTML = renderPixelSVG('girlCheer', 1.75);
+        let bonusNote = '';
+        if (!state.completedMissions.includes(m.id)) {
+          state.completedMissions.push(m.id);
+          addExp(30);
+          bonusNote = '<div class="font-extrabold text-saoRed">✨ ปลดล็อกภารกิจสำเร็จ! รับ +30 EXP</div>';
+          showToast(`🕵️ ผ่าน${m.title} รับ +30 EXP!`, 'bg-emerald-100 text-ink');
+          renderMissionsView();
+          // Re-grab feedback box after re-render
+          const freshFb = document.getElementById('mission-feedback-box');
+          if (freshFb) {
+            freshFb.className = 'border-2 border-dosGreen bg-emerald-50 rounded-2xl p-4 text-xs sm:text-sm space-y-2 animate-pop';
+            freshFb.innerHTML = `
+              <div class="font-extrabold text-dosGreen text-base">🎉 การตัดสินใจถูกต้อง!</div>
+              <p class="text-slate-700 font-body">${opt.feedback}</p>
+              ${bonusNote}
+              ${missionIdx < MISSIONS_DATA.length - 1
+                ? `<div class="pt-1"><button onclick="selectMission(${missionIdx + 1})" class="pixel-btn bg-ink text-white px-4 py-1.5 text-xs font-bold">ไปเคสถัดไป →</button></div>`
+                : `<div class="pt-1"><button onclick="switchView('dashboard')" class="pixel-btn bg-saoRed text-white px-4 py-1.5 text-xs font-bold">📊 ไปหน้าบันทึกผล & แดชบอร์ด →</button></div>`}
+            `;
+            freshFb.classList.remove('hidden');
+          }
+          return;
+        }
+        fbBox.className = 'border-2 border-dosGreen bg-emerald-50 rounded-2xl p-4 text-xs sm:text-sm space-y-2 animate-pop';
+        fbBox.innerHTML = `
+          <div class="font-extrabold text-dosGreen text-base">🎉 การตัดสินใจถูกต้อง!</div>
+          <p class="text-slate-700 font-body">${opt.feedback}</p>
+          ${missionIdx < MISSIONS_DATA.length - 1
+            ? `<div class="pt-1"><button onclick="selectMission(${missionIdx + 1})" class="pixel-btn bg-ink text-white px-4 py-1.5 text-xs font-bold">ไปเคสถัดไป →</button></div>`
+            : `<div class="pt-1"><button onclick="switchView('dashboard')" class="pixel-btn bg-saoRed text-white px-4 py-1.5 text-xs font-bold">📊 ไปหน้าบันทึกผล & แดชบอร์ด →</button></div>`}
+        `;
+      } else {
+        SoundFX.wrong();
+        if (mascotBox) mascotBox.innerHTML = renderPixelSVG('girlOops', 1.75);
+        fbBox.className = 'border-2 border-dontRed bg-red-50 rounded-2xl p-4 text-xs sm:text-sm space-y-2 animate-pop';
+        fbBox.innerHTML = `
+          <div class="font-extrabold text-dontRed text-base">⚠️ ลองพิจารณาใหม่อีกครั้งนะครับ</div>
+          <p class="text-slate-700 font-body">${opt.feedback}</p>
+        `;
+      }
+      fbBox.classList.remove('hidden');
+    }
+
+    /* =====================================================================
+       12. PARTICIPANT RECORD SUBMISSION & LIVE DASHBOARD
+       ===================================================================== */
+    const LOCAL_RECORDS_KEY = 'sao_ethics_local_records_v1';
+
+    // Complete built-in fallback lists (142 SAO Departments, 21 Positions, 20 Levels)
+    const FALLBACK_DEPARTMENTS = [
+      'สำนักงานการตรวจเงินแผ่นดิน (สำหรับผู้บริหาร)',
+      'สำนักอำนวยการคณะกรรมการตรวจเงินแผ่นดิน',
+      'สำนักผู้ว่าการตรวจเงินแผ่นดิน',
+      'สำนักวิชาการและให้คำปรึกษาการตรวจเงินแผ่นดิน',
+      'สำนักกำกับและส่งเสริมการตรวจเงินแผ่นดิน',
+      'สำนักวินัยการเงินการคลัง',
+      'สำนักกฎหมาย',
+      'สำนักคดี',
+      'สำนักการต่างประเทศ',
+      'สำนักวิจัย',
+      'สำนักนโยบายและแผนการตรวจเงินแผ่นดิน',
+      'สำนักประชาสัมพันธ์และสื่อสารองค์กร',
+      'สำนักการเงินและการคลัง',
+      'สำนักบริหารงานกลาง',
+      'สำนักบริหารทรัพยากรบุคคล',
+      'สำนักตรวจสอบภายใน',
+      'สำนักควบคุมและประกันคุณภาพการตรวจเงินแผ่นดิน',
+      'สถาบันพัฒนาการตรวจเงินแผ่นดิน',
+      'ศูนย์ดิจิทัลและนวัตกรรมการตรวจเงินแผ่นดิน',
+      'สำนักตรวจสอบระบบสารสนเทศ',
+      'สำนักตรวจสอบโครงการขนาดใหญ่',
+      ...Array.from({ length: 22 }, (_, i) => `สำนักตรวจเงินแผ่นดินที่ ${i + 1}`),
+      ...Array.from({ length: 3 }, (_, i) => `สำนักตรวจสอบการปฏิบัติตามกฎหมายที่ ${i + 1}`),
+      ...Array.from({ length: 5 }, (_, i) => `สำนักตรวจสอบผลสัมฤทธิ์และประสิทธิภาพการดำเนินงานที่ ${i + 1}`),
+      ...Array.from({ length: 15 }, (_, i) => `สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ ${i + 1}`),
+      'สำนักตรวจเงินแผ่นดินจังหวัดกระบี่', 'สำนักตรวจเงินแผ่นดินจังหวัดกาญจนบุรี', 'สำนักตรวจเงินแผ่นดินจังหวัดกาฬสินธุ์',
+      'สำนักตรวจเงินแผ่นดินจังหวัดกำแพงเพชร', 'สำนักตรวจเงินแผ่นดินจังหวัดขอนแก่น', 'สำนักตรวจเงินแผ่นดินจังหวัดจันทบุรี',
+      'สำนักตรวจเงินแผ่นดินจังหวัดฉะเชิงเทรา', 'สำนักตรวจเงินแผ่นดินจังหวัดชลบุรี', 'สำนักตรวจเงินแผ่นดินจังหวัดชัยนาท',
+      'สำนักตรวจเงินแผ่นดินจังหวัดชัยภูมิ', 'สำนักตรวจเงินแผ่นดินจังหวัดชุมพร', 'สำนักตรวจเงินแผ่นดินจังหวัดเชียงราย',
+      'สำนักตรวจเงินแผ่นดินจังหวัดเชียงใหม่', 'สำนักตรวจเงินแผ่นดินจังหวัดตรัง', 'สำนักตรวจเงินแผ่นดินจังหวัดตราด',
+      'สำนักตรวจเงินแผ่นดินจังหวัดตาก', 'สำนักตรวจเงินแผ่นดินจังหวัดนครนายก', 'สำนักตรวจเงินแผ่นดินจังหวัดนครปฐม',
+      'สำนักตรวจเงินแผ่นดินจังหวัดนครพนม', 'สำนักตรวจเงินแผ่นดินจังหวัดนครราชสีมา', 'สำนักตรวจเงินแผ่นดินจังหวัดนครศรีธรรมราช',
+      'สำนักตรวจเงินแผ่นดินจังหวัดนครสวรรค์', 'สำนักตรวจเงินแผ่นดินจังหวัดนนทบุรี', 'สำนักตรวจเงินแผ่นดินจังหวัดนราธิวาส',
+      'สำนักตรวจเงินแผ่นดินจังหวัดน่าน', 'สำนักตรวจเงินแผ่นดินจังหวัดบึงกาฬ', 'สำนักตรวจเงินแผ่นดินจังหวัดบุรีรัมย์',
+      'สำนักตรวจเงินแผ่นดินจังหวัดปทุมธานี', 'สำนักตรวจเงินแผ่นดินจังหวัดประจวบคีรีขันธ์', 'สำนักตรวจเงินแผ่นดินจังหวัดปราจีนบุรี',
+      'สำนักตรวจเงินแผ่นดินจังหวัดปัตตานี', 'สำนักตรวจเงินแผ่นดินจังหวัดพระนครศรีอยุธยา', 'สำนักตรวจเงินแผ่นดินจังหวัดพะเยา',
+      'สำนักตรวจเงินแผ่นดินจังหวัดพังงา', 'สำนักตรวจเงินแผ่นดินจังหวัดพัทลุง', 'สำนักตรวจเงินแผ่นดินจังหวัดพิจิตร',
+      'สำนักตรวจเงินแผ่นดินจังหวัดพิษณุโลก', 'สำนักตรวจเงินแผ่นดินจังหวัดเพชรบุรี', 'สำนักตรวจเงินแผ่นดินจังหวัดเพชรบูรณ์',
+      'สำนักตรวจเงินแผ่นดินจังหวัดแพร่', 'สำนักตรวจเงินแผ่นดินจังหวัดภูเก็ต', 'สำนักตรวจเงินแผ่นดินจังหวัดมหาสารคาม',
+      'สำนักตรวจเงินแผ่นดินจังหวัดมุกดาหาร', 'สำนักตรวจเงินแผ่นดินจังหวัดแม่ฮ่องสอน', 'สำนักตรวจเงินแผ่นดินจังหวัดยโสธร',
+      'สำนักตรวจเงินแผ่นดินจังหวัดยะลา', 'สำนักตรวจเงินแผ่นดินจังหวัดร้อยเอ็ด', 'สำนักตรวจเงินแผ่นดินจังหวัดระนอง',
+      'สำนักตรวจเงินแผ่นดินจังหวัดระยอง', 'สำนักตรวจเงินแผ่นดินจังหวัดราชบุรี', 'สำนักตรวจเงินแผ่นดินจังหวัดลพบุรี',
+      'สำนักตรวจเงินแผ่นดินจังหวัดลำปาง', 'สำนักตรวจเงินแผ่นดินจังหวัดลำพูน', 'สำนักตรวจเงินแผ่นดินจังหวัดเลย',
+      'สำนักตรวจเงินแผ่นดินจังหวัดศรีสะเกษ', 'สำนักตรวจเงินแผ่นดินจังหวัดสกลนคร', 'สำนักตรวจเงินแผ่นดินจังหวัดสงขลา',
+      'สำนักตรวจเงินแผ่นดินจังหวัดสตูล', 'สำนักตรวจเงินแผ่นดินจังหวัดสมุทรปราการ', 'สำนักตรวจเงินแผ่นดินจังหวัดสมุทรสงคราม',
+      'สำนักตรวจเงินแผ่นดินจังหวัดสมุทรสาคร', 'สำนักตรวจเงินแผ่นดินจังหวัดสระแก้ว', 'สำนักตรวจเงินแผ่นดินจังหวัดสระบุรี',
+      'สำนักตรวจเงินแผ่นดินจังหวัดสิงห์บุรี', 'สำนักตรวจเงินแผ่นดินจังหวัดสุโขทัย', 'สำนักตรวจเงินแผ่นดินจังหวัดสุพรรณบุรี',
+      'สำนักตรวจเงินแผ่นดินจังหวัดสุราษฎร์ธานี', 'สำนักตรวจเงินแผ่นดินจังหวัดสุรินทร์', 'สำนักตรวจเงินแผ่นดินจังหวัดหนองคาย',
+      'สำนักตรวจเงินแผ่นดินจังหวัดหนองบัวลำภู', 'สำนักตรวจเงินแผ่นดินจังหวัดอ่างทอง', 'สำนักตรวจเงินแผ่นดินจังหวัดอำนาจเจริญ',
+      'สำนักตรวจเงินแผ่นดินจังหวัดอุดรธานี', 'สำนักตรวจเงินแผ่นดินจังหวัดอุตรดิตถ์', 'สำนักตรวจเงินแผ่นดินจังหวัดอุทัยธานี',
+      'สำนักตรวจเงินแผ่นดินจังหวัดอุบลราชธานี',
+    ];
+
+    const FALLBACK_POSITIONS = [
+      'ผู้บริหาร', 'ผู้อำนวยการ', 'นักวิชาการตรวจเงินแผ่นดิน', 'นิติกร', 'นักทรัพยากรบุคคล',
+      'นักวิเคราะห์นโยบายและแผน', 'นักวิชาการคอมพิวเตอร์', 'นักประชาสัมพันธ์', 'นักวิชาการพัสดุ',
+      'นักวิเทศสัมพันธ์', 'นักวิชาการเงินและบัญชี', 'วิศวกร', 'นักวิชาการตรวจสอบภายใน',
+      'นักวิชาการโสตทัศนศึกษา', 'บรรณารักษ์', 'นักจัดการงานทั่วไป', 'เจ้าพนักงานการเงินและบัญชี',
+      'เจ้าพนักงานพัสดุ', 'เจ้าพนักงานธุรการ', 'ลูกจ้าง', 'อื่นๆ',
+    ];
+
+    const FALLBACK_LEVELS = [
+      'บริหาร ระดับสูง', 'บริหาร ระดับต้น', 'อำนวยการ ระดับสูง', 'อำนวยการ ระดับต้น',
+      'วิชาการ ระดับทรงคุณวุฒิ', 'วิชาการ ระดับเชี่ยวชาญ', 'วิชาการ ระดับชำนาญการพิเศษ',
+      'วิชาการ ระดับชำนาญการ', 'วิชาการ ระดับปฏิบัติการ', 'ทั่วไป ระดับอาวุโส',
+      'ทั่วไป ระดับชำนาญงาน', 'ทั่วไป ระดับปฏิบัติงาน', 'ลูกจ้างประจำ ส1', 'ลูกจ้างประจำ ส2',
+      'ลูกจ้างประจำ บ1', 'ลูกจ้างประจำ บ2', 'พสต. ชั้น 5', 'พสต. ชั้น 4', 'พสต. ชั้น 3', 'ลูกจ้างชั่วคราว',
+    ];
+
+    // Realistic fallback sample data when offline or WEB_APP_URL is not configured yet
+    const SAMPLE_DASHBOARD_RECORDS = [
+      { timestamp: '2026-12-01 09:15:20', fullName: 'นายสมศักดิ์ ตรวจการดี', department: 'สำนักตรวจเงินแผ่นดินที่ 1', position: 'นักวิชาการตรวจเงินแผ่นดิน', level: 'วิชาการ ระดับชำนาญการ', quizScore: 10, exp: 420 },
+      { timestamp: '2026-12-01 10:22:11', fullName: 'นางสาวกานดา รักเที่ยงธรรม', department: 'สำนักบริหารทรัพยากรบุคคล', position: 'นักทรัพยากรบุคคล', level: 'วิชาการ ระดับชำนาญการพิเศษ', quizScore: 9, exp: 390 },
+      { timestamp: '2026-12-01 11:05:45', fullName: 'นายธนพล พัฒนากิจ', department: 'ศูนย์ดิจิทัลและนวัตกรรมการตรวจเงินแผ่นดิน', position: 'นักวิชาการคอมพิวเตอร์', level: 'วิชาการ ระดับปฏิบัติการ', quizScore: 10, exp: 410 },
+      { timestamp: '2026-12-01 13:40:08', fullName: 'นางสาวปิยะดา ซื่อสัตย์', department: 'สำนักตรวจเงินแผ่นดินจังหวัดเชียงใหม่', position: 'นักวิชาการตรวจเงินแผ่นดิน', level: 'วิชาการ ระดับชำนาญการ', quizScore: 8, exp: 360 },
+      { timestamp: '2026-12-01 14:18:33', fullName: 'นายวีระชัย กฎหมายเด่น', department: 'สำนักกฎหมาย', position: 'นิติกร', level: 'วิชาการ ระดับชำนาญการพิเศษ', quizScore: 9, exp: 385 },
+      { timestamp: '2026-12-02 08:55:12', fullName: 'นางสาวณัฐชา โปร่งใส', department: 'สำนักตรวจเงินแผ่นดินจังหวัดขอนแก่น', position: 'นักวิชาการตรวจเงินแผ่นดิน', level: 'วิชาการ ระดับปฏิบัติการ', quizScore: 10, exp: 405 },
+      { timestamp: '2026-12-02 09:30:44', fullName: 'นายกิตติพงษ์ แผนงานดี', department: 'สำนักนโยบายและแผนการตรวจเงินแผ่นดิน', position: 'นักวิเคราะห์นโยบายและแผน', level: 'วิชาการ ระดับชำนาญการ', quizScore: 9, exp: 375 },
+      { timestamp: '2026-12-02 10:12:05', fullName: 'นางสาวศิริพร จัดการเยี่ยม', department: 'สำนักบริหารงานกลาง', position: 'นักจัดการงานทั่วไป', level: 'ทั่วไป ระดับชำนาญงาน', quizScore: 8, exp: 350 },
+    ];
+
+    let dropdownOptions = {
+      departments: [...FALLBACK_DEPARTMENTS],
+      positions: [...FALLBACK_POSITIONS],
+      levels: [...FALLBACK_LEVELS],
+    };
+
+    let dashboardRecords = [];
+
+    function populateDropdowns() {
+      const deptEl = document.getElementById('input-department');
+      const hintEl = document.getElementById('dept-count-hint');
+      if (deptEl) {
+        deptEl.innerHTML = '<option value="">-- เลือกสังกัด --</option>' +
+          dropdownOptions.departments.map((d) => `<option value="${d}">${d}</option>`).join('');
+        if (state.participantDept && dropdownOptions.departments.includes(state.participantDept)) {
+          deptEl.value = state.participantDept;
+        }
+      }
+      if (hintEl) {
+        hintEl.textContent = `ทั้งหมด ${dropdownOptions.departments.length} สังกัด`;
+      }
+
+      const posEl = document.getElementById('input-position');
+      if (posEl) {
+        posEl.innerHTML = '<option value="">-- เลือกตำแหน่ง --</option>' +
+          dropdownOptions.positions.map((p) => `<option value="${p}">${p}</option>`).join('');
+        if (state.participantPos) posEl.value = state.participantPos;
+      }
+
+      const lvlEl = document.getElementById('input-level');
+      if (lvlEl) {
+        lvlEl.innerHTML = '<option value="">-- เลือกระดับ --</option>' +
+          dropdownOptions.levels.map((l) => `<option value="${l}">${l}</option>`).join('');
+        if (state.participantLevel) lvlEl.value = state.participantLevel;
+      }
+
+      const nameEl = document.getElementById('input-fullname');
+      if (nameEl && state.participantName) nameEl.value = state.participantName;
+    }
+
+    async function fetchDropdownOptions() {
+      populateDropdowns();
+      if (!WEB_APP_URL) return;
+      try {
+        const res = await fetch(`${WEB_APP_URL}?action=options`);
+        if (!res.ok) return;
+        const data = await res.json();
+        if (Array.isArray(data.departments) && data.departments.length > 0) {
+          dropdownOptions.departments = data.departments;
+        }
+        if (Array.isArray(data.positions) && data.positions.length > 0) {
+          dropdownOptions.positions = data.positions;
+        }
+        if (Array.isArray(data.levels) && data.levels.length > 0) {
+          dropdownOptions.levels = data.levels;
+        }
+        populateDropdowns();
+      } catch (_) {
+        // Fallback gracefully to built-in lists
+      }
+    }
+
+    async function refreshDashboardData() {
+      const localList = getLocalSubmittedRecords();
+      let remoteList = null;
+
+      if (WEB_APP_URL) {
+        try {
+          const res = await fetch(`${WEB_APP_URL}?action=dashboard`);
+          if (res.ok) {
+            const data = await res.json();
+            if (Array.isArray(data.records)) {
+              remoteList = data.records;
+            }
+          }
+        } catch (_) {
+          // Fallback gracefully
+        }
+      }
+
+      if (remoteList !== null) {
+        dashboardRecords = remoteList;
+      } else {
+        dashboardRecords = [...localList, ...SAMPLE_DASHBOARD_RECORDS];
+      }
+
+      renderDashboardMetrics();
+      renderDepartmentSummaryTable();
+    }
+
+    function saveFormDraft() {
+      state.participantName = document.getElementById('input-fullname')?.value || '';
+      state.participantDept = document.getElementById('input-department')?.value || '';
+      state.participantPos = document.getElementById('input-position')?.value || '';
+      state.participantLevel = document.getElementById('input-level')?.value || '';
+      saveState();
+    }
+
+    function getCompletionStatus() {
+      const deckDone = state.learnedIds.length >= ETHICS_DATA.length;
+      const arcadeDone = Boolean(state.arcadeCompleted) || state.arcadeBest > 0;
+      const missionsDone = state.completedMissions.length >= MISSIONS_DATA.length;
+      return { deckDone, arcadeDone, missionsDone, allDone: deckDone && arcadeDone && missionsDone };
+    }
+
+    function renderFormChecklist() {
+      const el = getCompletionStatus();
+      const { lvl } = getLevelInfo(state.exp);
+
+      const setTxt = (id, txt) => { const n = document.getElementById(id); if (n) n.textContent = txt; };
+      setTxt('form-score-arcade', `🎮 คะแนนเกม: ${state.arcadeBest}/10`);
+      setTxt('form-score-exp', `⭐ EXP: ${state.exp}`);
+      setTxt('form-score-lvl', `🏅 Level ${lvl}`);
+
+      const box = document.getElementById('submit-checklist-box');
+      if (box) {
+        const row = (done, label, detail, targetView) => `
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 ${done ? 'text-dosGreen font-bold' : 'text-slate-700 font-semibold'}">
+              <span>${done ? '✅' : '⬜'}</span>
+              <span>${label} (${detail})</span>
+            </div>
+            ${done
+              ? '<span class="text-[11px] font-bold text-dosGreen">ครบแล้ว</span>'
+              : `<button onclick="switchView('${targetView}')" class="text-[11px] font-bold text-saoRed underline hover:text-ink">ไปทำ →</button>`}
+          </div>
+        `;
+        box.innerHTML = `
+          <div class="font-extrabold text-ink flex items-center justify-between">
+            <span>📋 เงื่อนไขการบันทึกผล</span>
+            <span class="${el.allDone ? 'text-dosGreen' : 'text-saoRed'}">${el.allDone ? 'พร้อมบันทึกแล้ว!' : 'ยังไม่ครบ'}</span>
+          </div>
+          ${row(el.deckDone, 'อ่านคลังจริยธรรม 4-8-7', `${state.learnedIds.length}/${ETHICS_DATA.length}`, 'deck')}
+          ${row(el.arcadeDone, 'เล่นเกม ใช่ หรือ ไม่? จบ 1 รอบ', el.arcadeDone ? 'ผ่านแล้ว' : 'ยังไม่เล่น', 'arcade')}
+          ${row(el.missionsDone, 'ผ่านภารกิจจำลอง 5 เคส', `${state.completedMissions.length}/${MISSIONS_DATA.length}`, 'missions')}
+        `;
+      }
+
+      const btn = document.getElementById('submit-record-btn');
+      if (btn) {
+        btn.disabled = !el.allDone;
+        if (el.allDone) {
+          btn.className = 'w-full pixel-btn bg-saoRed text-white py-3.5 px-4 text-sm sm:text-base font-extrabold flex items-center justify-center gap-2';
+          btn.innerHTML = '<span>💾</span><span>บันทึกข้อมูล & แสดงแดชบอร์ด</span>';
+        } else {
+          btn.className = 'w-full pixel-btn bg-slate-300 text-slate-600 py-3.5 px-4 text-sm sm:text-base font-extrabold flex items-center justify-center gap-2';
+          btn.innerHTML = '<span>🔒</span><span>ทำกิจกรรมให้ครบทั้ง 3 ส่วนเพื่อบันทึกผล</span>';
+        }
+      }
+    }
+
+    function switchDashboardTab(tab) {
+      activeDashboardTab = tab;
+      SoundFX.click();
+
+      const formSec = document.getElementById('dash-section-form');
+      const boardSec = document.getElementById('dash-section-board');
+      const formBtn = document.getElementById('subtab-form-btn');
+      const boardBtn = document.getElementById('subtab-board-btn');
+      const refreshBtn = document.getElementById('dashboard-refresh-btn');
+
+      if (tab === 'form') {
+        formSec?.classList.remove('hidden');
+        boardSec?.classList.add('hidden');
+        refreshBtn?.classList.add('hidden');
+        if (formBtn) formBtn.className = 'pixel-btn bg-saoRed text-white px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-1.5';
+        if (boardBtn) boardBtn.className = 'pixel-btn bg-white text-ink px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-1.5';
+        renderFormChecklist();
+      } else {
+        formSec?.classList.add('hidden');
+        boardSec?.classList.remove('hidden');
+        refreshBtn?.classList.remove('hidden');
+        if (formBtn) formBtn.className = 'pixel-btn bg-white text-ink px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-1.5';
+        if (boardBtn) boardBtn.className = 'pixel-btn bg-saoRed text-white px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-1.5';
+        refreshDashboardData();
+      }
+    }
+
+    function getLocalSubmittedRecords() {
+      try {
+        const raw = localStorage.getItem(LOCAL_RECORDS_KEY);
+        return raw ? JSON.parse(raw) : [];
+      } catch (_) {
+        return [];
+      }
+    }
+
+    function saveLocalSubmittedRecord(record) {
+      try {
+        const list = getLocalSubmittedRecords();
+        list.unshift(record);
+        localStorage.setItem(LOCAL_RECORDS_KEY, JSON.stringify(list.slice(0, 50)));
+      } catch (_) {}
+    }
+
+    function formatNowTimestamp() {
+      const d = new Date();
+      const p = (n) => String(n).padStart(2, '0');
+      return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}:${p(d.getSeconds())}`;
+    }
+
+    async function submitParticipantRecord() {
+      const eligibility = getCompletionStatus();
+      if (!eligibility.allDone) {
+        SoundFX.wrong();
+        showToast('กรุณาทำกิจกรรมให้ครบทั้ง 3 ส่วนก่อนบันทึกข้อมูลนะครับ', 'bg-amber-100 text-ink');
+        return;
+      }
+
+      const fullName = (document.getElementById('input-fullname')?.value || '').trim();
+      const department = (document.getElementById('input-department')?.value || '').trim();
+      const position = (document.getElementById('input-position')?.value || '').trim();
+      const level = (document.getElementById('input-level')?.value || '').trim();
+
+      if (!fullName || !department || !position || !level) {
+        SoundFX.wrong();
+        showToast('กรุณากรอก ชื่อ-นามสกุล, สังกัด, ตำแหน่ง และระดับ ให้ครบถ้วนครับ', 'bg-amber-100 text-ink');
+        return;
+      }
+
+      const btn = document.getElementById('submit-record-btn');
+      if (btn) {
+        btn.disabled = true;
+        btn.innerHTML = '<span>⏳</span><span>กำลังบันทึกข้อมูล...</span>';
+      }
+
+      const { lvl, rank } = getLevelInfo(state.exp);
+      const record = {
+        timestamp: formatNowTimestamp(),
+        fullName,
+        department,
+        position,
+        level,
+        quizScore: Number(state.arcadeBest) || 0,
+        totalScore: 10,
+        exp: state.exp,
+        rpgLevel: lvl,
+        rank,
+        learnedCount: `${state.learnedIds.length}/19`,
+        missionsPassed: `${state.completedMissions.length}/5`,
+      };
+
+      // Save locally immediately for instant feedback
+      saveLocalSubmittedRecord(record);
+      state.hasSubmitted = true;
+      saveState();
+
+      // Send silently to backend if configured
+      if (WEB_APP_URL) {
+        try {
+          await fetch(WEB_APP_URL, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify(record),
+          });
+        } catch (err) {
+          console.error('Submit error:', err);
+        }
+      }
+
+      SoundFX.levelUp();
+      showToast('🎉 บันทึกข้อมูลเข้าร่วมกิจกรรมเรียบร้อยแล้ว!', 'bg-dosGreen text-white');
+      showBuddyMessage('น้องเที่ยงธรรม', `บันทึกข้อมูลเรียบร้อยแล้วค่ะ! ขอบคุณผู้เข้าร่วมจาก ${department} 📊`, 'girlCheer');
+
+      // Show celebration banner and switch to Dashboard (no personal name displayed)
+      const banner = document.getElementById('dash-celebration-banner');
+      const title = document.getElementById('dash-celebration-title');
+      if (title) title.textContent = `บันทึกข้อมูลเรียบร้อยแล้ว! ขอบคุณผู้เข้าร่วมจาก ${department}`;
+      if (banner) banner.classList.remove('hidden');
+
+      renderFormChecklist();
+      switchDashboardTab('board');
+    }
+
+    function renderHorizontalChart(containerId, countsObj, barColor, limit = 10) {
+      const container = document.getElementById(containerId);
+      if (!container) return;
+      const entries = Object.entries(countsObj)
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, limit);
+
+      if (entries.length === 0) {
+        container.innerHTML = '<div class="text-slate-400 text-center py-4">ยังไม่มีข้อมูล</div>';
+        return;
+      }
+
+      const maxVal = entries[0][1] || 1;
+      container.innerHTML = entries.map(([label, count]) => {
+        const pct = Math.max(8, Math.round((count / maxVal) * 100));
+        return `
+          <div class="space-y-1">
+            <div class="flex items-center justify-between gap-2 text-[11px] font-bold">
+              <span class="truncate text-slate-700" title="${label}">${label}</span>
+              <span class="shrink-0 text-ink">${count.toLocaleString()} คน</span>
+            </div>
+            <div class="w-full h-2.5 bg-cream border border-ink/40 rounded-full overflow-hidden">
+              <div class="h-full ${barColor} rounded-full transition-all duration-500" style="width: ${pct}%"></div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderDepartmentSummaryTable() {
+      const tbody = document.getElementById('dashboard-table-body');
+      if (!tbody) return;
+      const q = (document.getElementById('dashboard-table-search')?.value || '').trim().toLowerCase();
+      const onlyActive = Boolean(document.getElementById('dept-only-active')?.checked);
+
+      // Aggregate stats by department across ALL departments in dropdownOptions + any extra in records
+      const statsMap = {};
+      dropdownOptions.departments.forEach((dept) => {
+        statsMap[dept] = { department: dept, count: 0, totalScore: 0, totalExp: 0 };
+      });
+
+      dashboardRecords.forEach((r) => {
+        const dept = (r.department || 'ไม่ระบุสังกัด').trim();
+        if (!statsMap[dept]) {
+          statsMap[dept] = { department: dept, count: 0, totalScore: 0, totalExp: 0 };
+        }
+        statsMap[dept].count += 1;
+        statsMap[dept].totalScore += Number(r.quizScore) || 0;
+        statsMap[dept].totalExp += Number(r.exp) || 0;
+      });
+
+      // Sort by participant count descending, then alphabetically
+      let rows = Object.values(statsMap).sort((a, b) => {
+        if (b.count !== a.count) return b.count - a.count;
+        return a.department.localeCompare(b.department, 'th');
+      });
+
+      if (onlyActive) {
+        rows = rows.filter((r) => r.count > 0);
+      }
+      if (q) {
+        rows = rows.filter((r) => r.department.toLowerCase().includes(q));
+      }
+
+      if (rows.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="5" class="py-6 text-center text-slate-400">ไม่พบสำนักที่ตรงกับเงื่อนไขการค้นหา</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = rows.map((row, idx) => {
+        const avgScore = row.count > 0 ? (row.totalScore / row.count).toFixed(1) + ' / 10' : '-';
+        const avgExp = row.count > 0 ? Math.round(row.totalExp / row.count).toLocaleString() : '-';
+        const badgeCls = row.count > 0
+          ? 'bg-emerald-100 text-dosGreen border border-dosGreen/40'
+          : 'bg-slate-100 text-slate-400';
+        return `
+          <tr class="hover:bg-amber-50/60 transition-colors ${row.count === 0 ? 'opacity-70' : ''}">
+            <td class="py-2.5 px-3 font-bold text-slate-500 text-center">${idx + 1}</td>
+            <td class="py-2.5 px-3 font-bold text-ink">${row.department}</td>
+            <td class="py-2.5 px-3 text-center">
+              <span class="inline-block px-2.5 py-0.5 rounded-full font-extrabold text-xs ${badgeCls}">
+                ${row.count.toLocaleString()} คน
+              </span>
+            </td>
+            <td class="py-2.5 px-3 text-center font-bold text-dutyBlue">${avgScore}</td>
+            <td class="py-2.5 px-3 text-center font-bold text-idealAmber">${avgExp}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function renderDashboardMetrics() {
+      const total = dashboardRecords.length;
+      const avgScore = total > 0
+        ? (dashboardRecords.reduce((s, r) => s + (Number(r.quizScore) || 0), 0) / total).toFixed(1)
+        : '0.0';
+      const avgExp = total > 0
+        ? Math.round(dashboardRecords.reduce((s, r) => s + (Number(r.exp) || 0), 0) / total)
+        : 0;
+
+      const deptCounts = {};
+      const posCounts = {};
+      const lvlCounts = {};
+
+      dashboardRecords.forEach((r) => {
+        const d = r.department || 'ไม่ระบุ';
+        const p = r.position || 'ไม่ระบุ';
+        const l = r.level || 'ไม่ระบุ';
+        deptCounts[d] = (deptCounts[d] || 0) + 1;
+        posCounts[p] = (posCounts[p] || 0) + 1;
+        lvlCounts[l] = (lvlCounts[l] || 0) + 1;
+      });
+
+      const setTxt = (id, v) => { const n = document.getElementById(id); if (n) n.textContent = v; };
+      setTxt('kpi-total-users', total.toLocaleString());
+      setTxt('kpi-avg-score', avgScore);
+      setTxt('kpi-total-depts', Object.keys(deptCounts).length.toLocaleString());
+      setTxt('kpi-avg-exp', avgExp.toLocaleString());
+
+      renderHorizontalChart('chart-departments', deptCounts, 'bg-saoRed', 10);
+      renderHorizontalChart('chart-positions', posCounts, 'bg-dutyBlue', 8);
+      renderHorizontalChart('chart-levels', lvlCounts, 'bg-conductTeal', 8);
+    }
+
+    /* =====================================================================
+       13. INITIALIZATION
+       ===================================================================== */
+    window.addEventListener('DOMContentLoaded', () => {
+      loadState();
+      mountStaticSprites();
+      updateHUD();
+      renderDeck();
+      fetchDropdownOptions();
+      renderFormChecklist();
+
+      // Restore font size preference
+      let savedFont = 'sm';
+      try { savedFont = localStorage.getItem('sao_ethics_font_scale') || 'sm'; } catch (_) {}
+      setFontScale(savedFont);
+
+      // Restore BGM volume preference (starts muted until user clicks play or drags slider)
+      let savedVol = 70;
+      try {
+        const rawVol = localStorage.getItem('sao_ethics_bgm_vol');
+        if (rawVol !== null && !Number.isNaN(Number(rawVol))) savedVol = Number(rawVol);
+      } catch (_) {}
+      SoundFX.setBGMVolume(savedVol / 100);
+      updateBGMUI();
+
+      // Close modal when clicking backdrop
+      const ethicsModal = document.getElementById('ethics-modal');
+      if (ethicsModal) {
+        ethicsModal.addEventListener('click', (e) => {
+          if (e.target === ethicsModal) closeEthicsModal();
+        });
+      }
+
+      // Close BGM popover when clicking outside
+      document.addEventListener('click', (e) => {
+        const wrapper = document.getElementById('bgm-control-wrapper');
+        if (wrapper && !wrapper.contains(e.target)) {
+          closeBGMPopover();
+        }
+      });
+    });
+  </script>
+</body>
+</html>

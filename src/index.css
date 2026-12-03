@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@theme {
+  --color-skycanvas: #F4F7FB;
+  --color-cream: #FFFDF7;
+  --color-ink: #1E293B;
+  --color-sao-red: #C81E2B;
+  --color-sao-crimson: #991B24;
+  --color-sao-gold: #F59E0B;
+  --color-coin-yellow: #FACC15;
+  --color-ideal-amber: #D97706;
+  --color-duty-blue: #2563EB;
+  --color-conduct-teal: #0D9488;
+  --color-dos-green: #16A34A;
+  --color-dont-red: #DC2626;
+  --font-sans: "Kanit", "Sarabun", system-ui, sans-serif;
+  --font-body: "Sarabun", "Kanit", system-ui, sans-serif;
+  --font-pixel: "Press Start 2P", "Kanit", monospace;
+}
+
+:root {
+  font-size: 16px;
+}
+
+html.font-scale-md {
+  font-size: 17.5px;
+}
+
+html.font-scale-lg {
+  font-size: 19px;
+}
+
+body {
+  background-color: #F4F7FB;
+  background-image:
+    radial-gradient(#DCE4F0 1.3px, transparent 1.3px),
+    radial-gradient(#E8EEF7 1.3px, #F4F7FB 1.3px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+  color: #1E293B;
+  font-family: "Kanit", "Sarabun", sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-body {
+  font-family: "Sarabun", "Kanit", sans-serif;
+}
+
+.font-pixel {
+  font-family: "Press Start 2P", "Kanit", monospace;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp Pixel Art Rendering */
+.pixel-art {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  shape-rendering: crispEdges;
+}
+
+/* Nintendo Toybox Tactile Card & Button System */
+.toy-card {
+  background: #FFFFFF;
+  border: 2.5px solid #1E293B;
+  border-radius: 1.25rem;
+  box-shadow: 0 5px 0 #1E293B;
+}
+
+.toy-card-soft {
+  background: #FFFFFF;
+  border: 2px solid #CBD5E1;
+  border-radius: 1.125rem;
+  box-shadow: 0 3px 0 #CBD5E1;
+}
+
+.toy-btn {
+  border: 2.5px solid #1E293B;
+  border-radius: 0.9rem;
+  box-shadow: 0 4px 0 #1E293B;
+  transition: transform 0.12s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.12s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.15s ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+.toy-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #1E293B;
+}
+
+.toy-btn:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #1E293B;
+}
+
+.toy-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.toy-btn:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #F59E0B;
+  outline-offset: 2px;
+}
+
+/* Smooth Touch Scroll */
+.touch-scroll {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #EDF2F7;
+}
+::-webkit-scrollbar-thumb {
+  background: #94A3B8;
+  border-radius: 999px;
+  border: 2px solid #EDF2F7;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C81E2B;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

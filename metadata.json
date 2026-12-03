@@ -1,0 +1,6 @@
+{
+  "name": "SAO Ethics Quest 4-8-7",
+  "description": "เกมผจญภัยเพื่อการเรียนรู้มาตรฐานทางจริยธรรม 4-8-7 ของสำนักงานการตรวจเงินแผ่นดิน สไตล์ Nintendo พร้อมภารกิจรายวัน กาชาปองสะสมรางวัล ระบบแรงก์ และแดชบอร์ดผู้เข้าร่วมกิจกรรม",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
